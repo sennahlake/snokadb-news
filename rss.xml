@@ -5,7 +5,15 @@
     <link>https://snokadb.se/nyheter</link>
     <description>Samlat nyhetsflöde för IFK Norrköping (metadata/länkar, inte fulltext).</description>
     <language>sv-se</language>
-    <lastBuildDate>Fri, 27 Nov 2026 19:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:30:00 GMT</lastBuildDate>
+    <item>
+      <title>Spelade på sprutor: &quot;Vissa morgnar fick jag gå på tå&quot;</title>
+      <link>https://www.nt.se/sport/fotboll/artikel/spelade-pa-sprutor-vissa-morgnar-fick-jag-ga-pa-ta/r1wn79xl</link>
+      <guid isPermaLink="false">nt-spelade-pa-sprutor-vissa-morgnar-fick-jag-ga-pa-ta-r1wn79xl</guid>
+      <pubDate>Sun, 29 Nov 2026 06:30:00 GMT</pubDate>
+      <description>Flyttfrågorna fortsätter omgärda Moutaz Neffati – som ger lugnande besked kring sin krånglande fot. – Jag ska egentligen få tillbaka min häl, säger han.</description>
+      <category>Norrköpings Tidningar</category>
+    </item>
     <item>
       <title>Brönner söker framtidssvar: &quot;Kanske det som saknas&quot;</title>
       <link>https://www.nt.se/sport/fotboll/artikel/bronner-soker-framtidssvar-kanske-det-som-saknas/lqp2n7er</link>
@@ -796,14 +804,6 @@
       <guid isPermaLink="false">ifk-snart-slapps-arskorten-2027</guid>
       <pubDate>Fri, 30 Oct 2026 15:03:28 GMT</pubDate>
       <description>Snart släpps årskorten 2027</description>
-      <category>IFK Norrköping</category>
-    </item>
-    <item>
-      <title>Superettans sista match på Parken – “Otroligt glad över vår resa i år”</title>
-      <link>https://ifknorrkoping.se/superettans-sista-match-pa-parken-otroligt-glad-over-var-resa-i-ar/</link>
-      <guid isPermaLink="false">ifk-superettans-sista-match-pa-parken-otroligt-glad-over-var-resa-i-ar</guid>
-      <pubDate>Fri, 30 Oct 2026 14:08:44 GMT</pubDate>
-      <description>Superettans sista match på Parken – “Otroligt glad över vår resa i år”</description>
       <category>IFK Norrköping</category>
     </item>
   </channel>
