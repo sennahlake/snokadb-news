@@ -5,7 +5,15 @@
     <link>https://snokadb.se/nyheter</link>
     <description>Samlat nyhetsflöde för IFK Norrköping (metadata/länkar, inte fulltext).</description>
     <language>sv-se</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:15:16 GMT</lastBuildDate>
+    <item>
+      <title>Ikväll: Årets sista medlemsmöte</title>
+      <link>https://ifknorrkoping.se/ikvall-arets-sista-medlemsmote/</link>
+      <guid isPermaLink="false">ifk-ikvall-arets-sista-medlemsmote</guid>
+      <pubDate>Mon, 30 Nov 2026 07:15:16 GMT</pubDate>
+      <description>Ikväll: Årets sista medlemsmöte</description>
+      <category>IFK Norrköping</category>
+    </item>
     <item>
       <title>Spelade på sprutor: &quot;Vissa morgnar fick jag gå på tå&quot;</title>
       <link>https://www.nt.se/sport/fotboll/artikel/spelade-pa-sprutor-vissa-morgnar-fick-jag-ga-pa-ta/r1wn79xl</link>
@@ -797,14 +805,6 @@
       <pubDate>Fri, 30 Oct 2026 16:17:06 GMT</pubDate>
       <description>Vi pratar om lördagens match mot Östersund, en av de bästa träningsmatcherna i IFK:s historia? Vilka spelare bör få speltid? Vad är viktigt efter att seriesegern blev klar? Och lite trams om astrologi.</description>
       <category>Genom Ljuva Livet</category>
-    </item>
-    <item>
-      <title>Snart släpps årskorten 2027</title>
-      <link>https://ifknorrkoping.se/snart-slapps-arskorten-2027/</link>
-      <guid isPermaLink="false">ifk-snart-slapps-arskorten-2027</guid>
-      <pubDate>Fri, 30 Oct 2026 15:03:28 GMT</pubDate>
-      <description>Snart släpps årskorten 2027</description>
-      <category>IFK Norrköping</category>
     </item>
   </channel>
 </rss>

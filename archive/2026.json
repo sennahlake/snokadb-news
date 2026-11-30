@@ -1,7 +1,40 @@
 {
   "year": 2026,
-  "itemCount": 862,
+  "itemCount": 863,
   "items": [
+    {
+      "id": "ifk-ikvall-arets-sista-medlemsmote",
+      "title": "Ikväll: Årets sista medlemsmöte",
+      "summary": "Ikväll: Årets sista medlemsmöte",
+      "source": "IFK Norrköping",
+      "sourceUrl": "https://ifknorrkoping.se/nyheter/",
+      "articleUrl": "https://ifknorrkoping.se/ikvall-arets-sista-medlemsmote/",
+      "publishedAt": "2026-11-30T07:15:16.000Z",
+      "category": "Officiellt",
+      "tags": [
+        "Officiellt"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "Officiellt"
+      ],
+      "access": {
+        "type": "free",
+        "label": "Fri läsning"
+      },
+      "relevance": {
+        "level": "high",
+        "score": 100,
+        "matchedBy": [
+          "Originalkälla",
+          "Officiell klubbkälla"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "ifk"
+    },
     {
       "id": "nt-spelade-pa-sprutor-vissa-morgnar-fick-jag-ga-pa-ta-r1wn79xl",
       "title": "Spelade på sprutor: \"Vissa morgnar fick jag gå på tå\"",
