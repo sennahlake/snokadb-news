@@ -1,7 +1,96 @@
 {
   "year": 2026,
-  "itemCount": 863,
+  "itemCount": 865,
   "items": [
+    {
+      "id": "nt-ifks-gladjebesked-har-fatt-ceesay-pengarna-som-saknades-lyxpwe9r",
+      "title": "IFK:s glädjebesked: Har fått Ceesay-pengarna som saknades",
+      "summary": "IFK saknade en betalning från Antalyaspor. Nu är huvudbeloppet inbetalt.",
+      "source": "Norrköpings Tidningar",
+      "sourceUrl": "https://www.nt.se/sport/fotboll",
+      "articleUrl": "https://www.nt.se/sport/fotboll/artikel/ifks-gladjebesked-har-fatt-ceesay-pengarna-som-saknades/lyxpwe9r",
+      "publishedAt": "2026-11-30T15:24:00.000Z",
+      "category": "Lokal",
+      "tags": [
+        "Extern originalkälla",
+        "Lokal"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "NT"
+      ],
+      "access": {
+        "type": "paywalled",
+        "label": "Låst",
+        "allowWhenHidingPaywalled": true
+      },
+      "relevance": {
+        "level": "high",
+        "score": 88,
+        "matchedBy": [
+          "Originalkälla",
+          "Lokal originalkälla"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "nt",
+      "archiveRefs": [
+        {
+          "provider": "KB/Svenska tidningar",
+          "publication": "Norrköpings Tidningar",
+          "date": "2026-11-30",
+          "status": "expected",
+          "note": "Metadata sparad för framtida sökning i KB/Svenska tidningar."
+        }
+      ]
+    },
+    {
+      "id": "nt-sa-var-ifks-sista-medlemsmote-for-aret-r0en5zpj",
+      "title": "Så var IFK:s sista medlemsmöte för året",
+      "summary": "IFK Norrköping kallar till årets sista medlemsmöte. NT-sporten är på plats och rapporterar om det viktigaste från kvällen här.",
+      "source": "Norrköpings Tidningar",
+      "sourceUrl": "https://www.nt.se/sport/fotboll",
+      "articleUrl": "https://www.nt.se/sport/fotboll/artikel/sa-var-ifks-sista-medlemsmote-for-aret/r0en5zpj",
+      "publishedAt": "2026-11-30T14:00:00.000Z",
+      "category": "Lokal",
+      "tags": [
+        "Extern originalkälla",
+        "Lokal"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "NT"
+      ],
+      "access": {
+        "type": "paywalled",
+        "label": "Låst",
+        "allowWhenHidingPaywalled": true
+      },
+      "relevance": {
+        "level": "high",
+        "score": 88,
+        "matchedBy": [
+          "Originalkälla",
+          "Lokal originalkälla",
+          "IFK i ingress"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "nt",
+      "archiveRefs": [
+        {
+          "provider": "KB/Svenska tidningar",
+          "publication": "Norrköpings Tidningar",
+          "date": "2026-11-30",
+          "status": "expected",
+          "note": "Metadata sparad för framtida sökning i KB/Svenska tidningar."
+        }
+      ]
+    },
     {
       "id": "ifk-ikvall-arets-sista-medlemsmote",
       "title": "Ikväll: Årets sista medlemsmöte",

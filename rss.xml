@@ -5,7 +5,23 @@
     <link>https://snokadb.se/nyheter</link>
     <description>Samlat nyhetsflöde för IFK Norrköping (metadata/länkar, inte fulltext).</description>
     <language>sv-se</language>
-    <lastBuildDate>Mon, 30 Nov 2026 07:15:16 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:24:00 GMT</lastBuildDate>
+    <item>
+      <title>IFK:s glädjebesked: Har fått Ceesay-pengarna som saknades</title>
+      <link>https://www.nt.se/sport/fotboll/artikel/ifks-gladjebesked-har-fatt-ceesay-pengarna-som-saknades/lyxpwe9r</link>
+      <guid isPermaLink="false">nt-ifks-gladjebesked-har-fatt-ceesay-pengarna-som-saknades-lyxpwe9r</guid>
+      <pubDate>Mon, 30 Nov 2026 15:24:00 GMT</pubDate>
+      <description>IFK saknade en betalning från Antalyaspor. Nu är huvudbeloppet inbetalt.</description>
+      <category>Norrköpings Tidningar</category>
+    </item>
+    <item>
+      <title>Så var IFK:s sista medlemsmöte för året</title>
+      <link>https://www.nt.se/sport/fotboll/artikel/sa-var-ifks-sista-medlemsmote-for-aret/r0en5zpj</link>
+      <guid isPermaLink="false">nt-sa-var-ifks-sista-medlemsmote-for-aret-r0en5zpj</guid>
+      <pubDate>Mon, 30 Nov 2026 14:00:00 GMT</pubDate>
+      <description>IFK Norrköping kallar till årets sista medlemsmöte. NT-sporten är på plats och rapporterar om det viktigaste från kvällen här.</description>
+      <category>Norrköpings Tidningar</category>
+    </item>
     <item>
       <title>Ikväll: Årets sista medlemsmöte</title>
       <link>https://ifknorrkoping.se/ikvall-arets-sista-medlemsmote/</link>
@@ -789,22 +805,6 @@
       <pubDate>Sat, 31 Oct 2026 09:14:00 GMT</pubDate>
       <description>IFK vann med 3–0 mot Östersund. Här kan du läsa vår liverapportering i efterhand.</description>
       <category>Norrköpings Tidningar</category>
-    </item>
-    <item>
-      <title>IFK:s markförsäljning tar tid: &quot;Inte så att vi går på knäna&quot;</title>
-      <link>https://www.nt.se/sport/fotboll/artikel/ifks-markforsaljning-tar-tid-inte-sa-att-vi-gar-pa-knana/rmw2528l</link>
-      <guid isPermaLink="false">nt-ifks-markforsaljning-tar-tid-inte-sa-att-vi-gar-pa-knana-rmw2528l</guid>
-      <pubDate>Fri, 30 Oct 2026 19:00:00 GMT</pubDate>
-      <description>Försäljningen av den södra planen drar ut på tiden. – Vi är inte så stressade över det, säger IFK-ordföranden Martin Gyllix.</description>
-      <category>Norrköpings Tidningar</category>
-    </item>
-    <item>
-      <title>202. Trähundens tecken</title>
-      <link>https://pod.space/genomljuvalivet/202-trahundens-tecken</link>
-      <guid isPermaLink="false">genom-ljuva-livet-202-trahundens-tecken</guid>
-      <pubDate>Fri, 30 Oct 2026 16:17:06 GMT</pubDate>
-      <description>Vi pratar om lördagens match mot Östersund, en av de bästa träningsmatcherna i IFK:s historia? Vilka spelare bör få speltid? Vad är viktigt efter att seriesegern blev klar? Och lite trams om astrologi.</description>
-      <category>Genom Ljuva Livet</category>
     </item>
   </channel>
 </rss>
