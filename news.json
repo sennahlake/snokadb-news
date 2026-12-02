@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T21:19:55.646Z",
-  "itemCount": 4783,
+  "generatedAt": "2026-12-02T08:55:30.642Z",
+  "itemCount": 4787,
   "sourceSummary": [
     {
       "source": "IFK Norrköping",
@@ -10,7 +10,7 @@
     },
     {
       "source": "Norrköpings Tidningar",
-      "count": 2,
+      "count": 3,
       "ok": true
     },
     {
@@ -21,7 +21,7 @@
     },
     {
       "source": "SVT",
-      "count": 0,
+      "count": 1,
       "ok": true
     },
     {
@@ -68,6 +68,199 @@
     }
   ],
   "items": [
+    {
+      "id": "nt-ifk-mittfaltaren-en-late-bloomer-vet-hur-mycket-jag-jobbat-r0en7dpj",
+      "title": "IFK-mittfältaren en late bloomer: \"Vet hur mycket jag jobbat\"",
+      "summary": "Vägen till en högstaliga har varit lång. Nästa år är Ryan Nelson, 29, där. – I mitt huvud har jag aldrig gett upp, säger mittfältaren.",
+      "source": "Norrköpings Tidningar",
+      "sourceUrl": "https://www.nt.se/sport/fotboll",
+      "articleUrl": "https://www.nt.se/sport/fotboll/artikel/ifk-mittfaltaren-en-late-bloomer-vet-hur-mycket-jag-jobbat/r0en7dpj",
+      "publishedAt": "2026-12-02T05:00:00.000Z",
+      "category": "Lokal",
+      "tags": [
+        "Extern originalkälla",
+        "Lokal",
+        "Herr"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "NT"
+      ],
+      "access": {
+        "type": "paywalled",
+        "label": "Låst",
+        "allowWhenHidingPaywalled": true
+      },
+      "relevance": {
+        "level": "high",
+        "score": 92,
+        "matchedBy": [
+          "Originalkälla",
+          "Lokal originalkälla",
+          "Kopplad spelare"
+        ]
+      },
+      "players": [
+        {
+          "name": "Ryan Nelson",
+          "slug": "ryan-nelson",
+          "side": "Herr",
+          "relation": "current",
+          "currentSeason": 2026,
+          "seasons": [
+            2026
+          ]
+        }
+      ],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "nt",
+      "archiveRefs": [
+        {
+          "provider": "KB/Svenska tidningar",
+          "publication": "Norrköpings Tidningar",
+          "date": "2026-12-02",
+          "status": "expected",
+          "note": "Metadata sparad för framtida sökning i KB/Svenska tidningar."
+        }
+      ]
+    },
+    {
+      "id": "nt-uppgifter-aik-visar-intresse-for-ifk-backen-r1wnmnxl",
+      "title": "Uppgifter: AIK visar intresse för IFK-backen",
+      "summary": "AIK visar intresse för IFK:s högerback Moutaz Neffati. Enligt våra uppgifter kan det dock påverkas av att klubbens tränare José Riveiro ser ut att vara på väg bort.",
+      "source": "Norrköpings Tidningar",
+      "sourceUrl": "https://www.nt.se/sport/fotboll",
+      "articleUrl": "https://www.nt.se/sport/fotboll/artikel/uppgifter-aik-visar-intresse-for-ifk-backen/r1wnmnxl",
+      "publishedAt": "2026-12-01T19:10:00.000Z",
+      "category": "Lokal",
+      "tags": [
+        "Extern originalkälla",
+        "Lokal",
+        "Herr"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "NT"
+      ],
+      "access": {
+        "type": "paywalled",
+        "label": "Låst",
+        "allowWhenHidingPaywalled": true
+      },
+      "relevance": {
+        "level": "high",
+        "score": 92,
+        "matchedBy": [
+          "Originalkälla",
+          "Lokal originalkälla",
+          "Kopplad spelare"
+        ]
+      },
+      "players": [
+        {
+          "name": "Moutaz Neffati",
+          "slug": "moutaz-neffati",
+          "side": "Herr",
+          "relation": "current",
+          "currentSeason": 2026,
+          "seasons": [
+            2026
+          ]
+        }
+      ],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "nt",
+      "archiveRefs": [
+        {
+          "provider": "KB/Svenska tidningar",
+          "publication": "Norrköpings Tidningar",
+          "date": "2026-12-01",
+          "status": "expected",
+          "note": "Metadata sparad för framtida sökning i KB/Svenska tidningar."
+        }
+      ]
+    },
+    {
+      "id": "nt-sportchefen-ska-lamna-ifk-basen-bemoter-uppgifterna-lw6d82yj",
+      "title": "Sportchefen ska lämna – IFK-basen bemöter uppgifterna",
+      "summary": "Sportchefen för IFK:s damlag är på väg bort. Nu kommenterar två huvudpersoner NT:s uppgifter. – Vi ser över hela staben, säger ordföranden Martin Gyllix. – Det kommer att bli tydligt framöver, säger Dennis Popperyd.",
+      "source": "Norrköpings Tidningar",
+      "sourceUrl": "https://www.nt.se/sport/fotboll",
+      "articleUrl": "https://www.nt.se/sport/fotboll/artikel/sportchefen-ska-lamna-ifk-basen-bemoter-uppgifterna/lw6d82yj",
+      "publishedAt": "2026-12-01T15:12:00.000Z",
+      "category": "Lokal",
+      "tags": [
+        "Extern originalkälla",
+        "Lokal",
+        "Dam"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "NT"
+      ],
+      "access": {
+        "type": "paywalled",
+        "label": "Låst",
+        "allowWhenHidingPaywalled": true
+      },
+      "relevance": {
+        "level": "high",
+        "score": 88,
+        "matchedBy": [
+          "Originalkälla",
+          "Lokal originalkälla"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "nt",
+      "archiveRefs": [
+        {
+          "provider": "KB/Svenska tidningar",
+          "publication": "Norrköpings Tidningar",
+          "date": "2026-12-01",
+          "status": "expected",
+          "note": "Metadata sparad för framtida sökning i KB/Svenska tidningar."
+        }
+      ]
+    },
+    {
+      "id": "svt-simning-varldsrekord-av-gretchen-walsh-nar-kortbane-vm-inleddes",
+      "title": "Gretchen Walsh satte ett av sex världsrekord när kortbane-VM inleddes",
+      "summary": "Kortbane-VM i simning i Peking fick en flygande start med sex världsrekord bara den första dagen. Gretchen Walsh vann sin semifinal på 50 meter fjäril på 23,62 där Sara Junevik hade näst snabbaste tid. – Jag vill vara den bästa versionen av mig själv och hoppas att allt hårt arbete ska ge resultat, säger Walsh i SVT:s sändning.",
+      "source": "SVT",
+      "sourceUrl": "https://www.svt.se/sport/fotboll",
+      "articleUrl": "https://www.svt.se/sport/simning/varldsrekord-av-gretchen-walsh-nar-kortbane-vm-inleddes",
+      "publishedAt": "2026-12-01T11:41:51.000Z",
+      "category": "Nyhet",
+      "tags": [
+        "Extern originalkälla",
+        "Public service"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "SVT"
+      ],
+      "access": {
+        "type": "free",
+        "label": "Fri läsning"
+      },
+      "relevance": {
+        "level": "medium",
+        "score": 78,
+        "matchedBy": [
+          "Originalkälla",
+          "IFK i ingress"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "svt"
+    },
     {
       "id": "nt-ifks-gladjebesked-har-fatt-ceesay-pengarna-som-saknades-lyxpwe9r",
       "title": "IFK:s glädjebesked: Har fått Ceesay-pengarna som saknades",
