@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T08:55:30.642Z",
-  "itemCount": 4787,
+  "generatedAt": "2026-12-03T11:25:49.821Z",
+  "itemCount": 4792,
   "sourceSummary": [
     {
       "source": "IFK Norrköping",
@@ -10,7 +10,7 @@
     },
     {
       "source": "Norrköpings Tidningar",
-      "count": 3,
+      "count": 2,
       "ok": true
     },
     {
@@ -32,7 +32,7 @@
     },
     {
       "source": "SportExpressen",
-      "count": 0,
+      "count": 1,
       "ok": true
     },
     {
@@ -58,7 +58,7 @@
     },
     {
       "source": "Studio Peking",
-      "count": 152,
+      "count": 153,
       "ok": true
     },
     {
@@ -68,6 +68,236 @@
     }
   ],
   "items": [
+    {
+      "id": "nt-bekraftar-intresse-fran-ifk-funnits-en-dialog-rmw92ynl",
+      "title": "Bekräftar intresse från IFK: \"Funnits en dialog\"",
+      "summary": "Gustaf Bruzelius sonderar terrängen – och bekräftar NT:s nyhet. Backen tror att Eldar Abdulic filosofi skulle passa honom. – Vi ser ganska lika på hur vi vill spela fotboll, säger han.",
+      "source": "Norrköpings Tidningar",
+      "sourceUrl": "https://www.nt.se/sport/fotboll",
+      "articleUrl": "https://www.nt.se/sport/fotboll/artikel/bekraftar-intresse-fran-ifk-funnits-en-dialog/rmw92ynl",
+      "publishedAt": "2026-12-03T10:58:00.000Z",
+      "category": "Lokal",
+      "tags": [
+        "Extern originalkälla",
+        "Lokal"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "NT"
+      ],
+      "access": {
+        "type": "paywalled",
+        "label": "Låst",
+        "allowWhenHidingPaywalled": true
+      },
+      "relevance": {
+        "level": "high",
+        "score": 88,
+        "matchedBy": [
+          "Originalkälla",
+          "Lokal originalkälla"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "nt",
+      "archiveRefs": [
+        {
+          "provider": "KB/Svenska tidningar",
+          "publication": "Norrköpings Tidningar",
+          "date": "2026-12-03",
+          "status": "expected",
+          "note": "Metadata sparad för framtida sökning i KB/Svenska tidningar."
+        }
+      ]
+    },
+    {
+      "id": "svt-simning-sara-curtis-slog-till-med-varldsrekord-i-forsoken",
+      "title": "Sara Curtis slog till med världsrekord i försöken",
+      "summary": "Världsrekorden avlöser varandra under kortbane-VM i Peking. Natten till torsdag slogs ännu ett när Sara Curtis var starkast i försöken på 50 meter rygg på tiden 25,04. – Titta på klockan! utbrast kommentatorn.",
+      "source": "SVT",
+      "sourceUrl": "https://www.svt.se/sport/fotboll",
+      "articleUrl": "https://www.svt.se/sport/simning/sara-curtis-slog-till-med-varldsrekord-i-forsoken",
+      "publishedAt": "2026-12-03T09:02:22.000Z",
+      "category": "Nyhet",
+      "tags": [
+        "Extern originalkälla",
+        "Public service"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "SVT"
+      ],
+      "access": {
+        "type": "free",
+        "label": "Fri läsning"
+      },
+      "relevance": {
+        "level": "medium",
+        "score": 78,
+        "matchedBy": [
+          "Originalkälla",
+          "IFK i ingress"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "svt"
+    },
+    {
+      "id": "sportexpressen-allsvenskan-storslam-for-norrkoping-vann-samtliga-priser",
+      "title": "Storslam för Norrköping – vann samtliga priser",
+      "summary": "IFK Norrköping vann allt på allsvenskans stora pris-galan. Och Djurgårdsryktade Noel Sernelius, 20, prisades som seriens bästa spelare. – Om jag ska röra på mig måste det vara något väldigt bra, säger han.",
+      "source": "SportExpressen",
+      "sourceUrl": "https://www.expressen.se/sport/fotboll/",
+      "articleUrl": "https://www.expressen.se/sport/fotboll/allsvenskan/storslam-for-norrkoping-vann-samtliga-priser/",
+      "publishedAt": "2026-12-03T08:47:34.000Z",
+      "category": "Nyhet",
+      "tags": [
+        "Extern originalkälla",
+        "Herr"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "SportExpressen"
+      ],
+      "access": {
+        "type": "free",
+        "label": "Fri läsning"
+      },
+      "relevance": {
+        "level": "high",
+        "score": 82,
+        "matchedBy": [
+          "Originalkälla",
+          "IFK i ingress",
+          "Kopplad spelare"
+        ]
+      },
+      "players": [
+        {
+          "name": "Noel Sernelius",
+          "slug": "noel-sernelius",
+          "side": "Herr",
+          "relation": "current",
+          "currentSeason": 2026,
+          "seasons": [
+            2026
+          ]
+        }
+      ],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "sportexpressen",
+      "archiveRefs": [
+        {
+          "provider": "KB/Svenska tidningar",
+          "publication": "SportExpressen",
+          "date": "2026-12-03",
+          "status": "expected",
+          "note": "Metadata sparad för framtida sökning i KB/Svenska tidningar."
+        }
+      ]
+    },
+    {
+      "id": "nt-prisregn-over-ifks-segerorganisatorer-rgo56wej",
+      "title": "Prisregn över IFK:s segerorganisatörer",
+      "summary": "IFK Norrköping vann superettan i överlägsen stil – och var följaktligen dominant när det vankades galakväll.",
+      "source": "Norrköpings Tidningar",
+      "sourceUrl": "https://www.nt.se/sport/fotboll",
+      "articleUrl": "https://www.nt.se/sport/fotboll/artikel/prisregn-over-ifks-segerorganisatorer/rgo56wej",
+      "publishedAt": "2026-12-03T07:55:00.000Z",
+      "category": "Lokal",
+      "tags": [
+        "Extern originalkälla",
+        "Lokal",
+        "Herr"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "NT"
+      ],
+      "access": {
+        "type": "paywalled",
+        "label": "Låst",
+        "allowWhenHidingPaywalled": true
+      },
+      "relevance": {
+        "level": "high",
+        "score": 88,
+        "matchedBy": [
+          "Originalkälla",
+          "Lokal originalkälla",
+          "IFK i ingress"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "nt",
+      "archiveRefs": [
+        {
+          "provider": "KB/Svenska tidningar",
+          "publication": "Norrköpings Tidningar",
+          "date": "2026-12-03",
+          "status": "expected",
+          "note": "Metadata sparad för framtida sökning i KB/Svenska tidningar."
+        }
+      ]
+    },
+    {
+      "id": "studio-peking-medlemsmotet",
+      "title": "Medlemsmötet",
+      "summary": "I veckans avsnitt: Medlemsmötet, Dennis Popperyds framtid, Noel Sernelius vägskäl och silly season i stort. Medverkande: Eric Persson och Christer Gustafson.",
+      "source": "Studio Peking",
+      "sourceUrl": "https://poddtoppen.se/podcast/1738623973/studio-peking",
+      "articleUrl": "https://pod.space/studiopeking/medlemsmotet",
+      "publishedAt": "2026-12-02T11:03:47.000Z",
+      "category": "Podd",
+      "tags": [
+        "Extern originalkälla",
+        "Podd",
+        "Supporter",
+        "Herr"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "Studio Peking",
+        "Podd",
+        "Supporter"
+      ],
+      "access": {
+        "type": "free",
+        "label": "Fri lyssning"
+      },
+      "relevance": {
+        "level": "high",
+        "score": 94,
+        "matchedBy": [
+          "Originalkälla",
+          "IFK-podd",
+          "IFK i artikel-URL",
+          "Kopplad spelare"
+        ]
+      },
+      "players": [
+        {
+          "name": "Noel Sernelius",
+          "slug": "noel-sernelius",
+          "side": "Herr",
+          "relation": "current",
+          "currentSeason": 2026,
+          "seasons": [
+            2026
+          ]
+        }
+      ],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "studio-peking"
+    },
     {
       "id": "nt-ifk-mittfaltaren-en-late-bloomer-vet-hur-mycket-jag-jobbat-r0en7dpj",
       "title": "IFK-mittfältaren en late bloomer: \"Vet hur mycket jag jobbat\"",
