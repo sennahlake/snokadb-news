@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T11:25:49.821Z",
-  "itemCount": 4792,
+  "generatedAt": "2026-12-04T07:51:16.720Z",
+  "itemCount": 4794,
   "sourceSummary": [
     {
       "source": "IFK Norrköping",
@@ -10,7 +10,7 @@
     },
     {
       "source": "Norrköpings Tidningar",
-      "count": 2,
+      "count": 3,
       "ok": true
     },
     {
@@ -21,7 +21,7 @@
     },
     {
       "source": "SVT",
-      "count": 1,
+      "count": 0,
       "ok": true
     },
     {
@@ -32,7 +32,7 @@
     },
     {
       "source": "SportExpressen",
-      "count": 1,
+      "count": 0,
       "ok": true
     },
     {
@@ -68,6 +68,96 @@
     }
   ],
   "items": [
+    {
+      "id": "nt-hittade-tillbaka-pa-on-ett-av-de-basta-aren-i-mitt-liv-j82y09yj",
+      "title": "Hittade tillbaka på ön: \"Ett av de bästa åren i mitt liv\"",
+      "summary": "Utlåningen till Åland United gav effekt. På ön fick Viktoria Veber nya perspektiv. – Det var tufft att lämna, säger hon.",
+      "source": "Norrköpings Tidningar",
+      "sourceUrl": "https://www.nt.se/sport/fotboll",
+      "articleUrl": "https://www.nt.se/sport/fotboll/artikel/hittade-tillbaka-pa-on-ett-av-de-basta-aren-i-mitt-liv/j82y09yj",
+      "publishedAt": "2026-12-04T07:00:00.000Z",
+      "category": "Lokal",
+      "tags": [
+        "Extern originalkälla",
+        "Lokal",
+        "Dam"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "NT"
+      ],
+      "access": {
+        "type": "paywalled",
+        "label": "Låst",
+        "allowWhenHidingPaywalled": true
+      },
+      "relevance": {
+        "level": "high",
+        "score": 92,
+        "matchedBy": [
+          "Originalkälla",
+          "Lokal originalkälla",
+          "Kopplad spelare"
+        ]
+      },
+      "players": [
+        {
+          "name": "Viktoria Veber",
+          "slug": "viktoria-veber",
+          "side": "Dam",
+          "relation": "current",
+          "currentSeason": 2026,
+          "seasons": [
+            2026
+          ]
+        }
+      ],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "nt",
+      "archiveRefs": [
+        {
+          "provider": "KB/Svenska tidningar",
+          "publication": "Norrköpings Tidningar",
+          "date": "2026-12-04",
+          "status": "expected",
+          "note": "Metadata sparad för framtida sökning i KB/Svenska tidningar."
+        }
+      ]
+    },
+    {
+      "id": "ifk-eldars-gyllene-ar-pa-parken-jurelius-var-inte-sa-glad-pa-mig",
+      "title": "Eldars gyllene år på Parken – “Jurelius var inte så glad på mig…”",
+      "summary": "Eldars gyllene år på Parken – “Jurelius var inte så glad på mig…”",
+      "source": "IFK Norrköping",
+      "sourceUrl": "https://ifknorrkoping.se/nyheter/",
+      "articleUrl": "https://ifknorrkoping.se/eldars-gyllene-ar-pa-parken-jurelius-var-inte-sa-glad-pa-mig/",
+      "publishedAt": "2026-12-03T14:25:16.000Z",
+      "category": "Officiellt",
+      "tags": [
+        "Officiellt"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "Officiellt"
+      ],
+      "access": {
+        "type": "free",
+        "label": "Fri läsning"
+      },
+      "relevance": {
+        "level": "high",
+        "score": 100,
+        "matchedBy": [
+          "Originalkälla",
+          "Officiell klubbkälla"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "ifk"
+    },
     {
       "id": "nt-bekraftar-intresse-fran-ifk-funnits-en-dialog-rmw92ynl",
       "title": "Bekräftar intresse från IFK: \"Funnits en dialog\"",

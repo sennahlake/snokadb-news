@@ -5,7 +5,23 @@
     <link>https://snokadb.se/nyheter</link>
     <description>Samlat nyhetsflöde för IFK Norrköping (metadata/länkar, inte fulltext).</description>
     <language>sv-se</language>
-    <lastBuildDate>Thu, 03 Dec 2026 10:58:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Hittade tillbaka på ön: &quot;Ett av de bästa åren i mitt liv&quot;</title>
+      <link>https://www.nt.se/sport/fotboll/artikel/hittade-tillbaka-pa-on-ett-av-de-basta-aren-i-mitt-liv/j82y09yj</link>
+      <guid isPermaLink="false">nt-hittade-tillbaka-pa-on-ett-av-de-basta-aren-i-mitt-liv-j82y09yj</guid>
+      <pubDate>Fri, 04 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Utlåningen till Åland United gav effekt. På ön fick Viktoria Veber nya perspektiv. – Det var tufft att lämna, säger hon.</description>
+      <category>Norrköpings Tidningar</category>
+    </item>
+    <item>
+      <title>Eldars gyllene år på Parken – “Jurelius var inte så glad på mig…”</title>
+      <link>https://ifknorrkoping.se/eldars-gyllene-ar-pa-parken-jurelius-var-inte-sa-glad-pa-mig/</link>
+      <guid isPermaLink="false">ifk-eldars-gyllene-ar-pa-parken-jurelius-var-inte-sa-glad-pa-mig</guid>
+      <pubDate>Thu, 03 Dec 2026 14:25:16 GMT</pubDate>
+      <description>Eldars gyllene år på Parken – “Jurelius var inte så glad på mig…”</description>
+      <category>IFK Norrköping</category>
+    </item>
     <item>
       <title>Bekräftar intresse från IFK: &quot;Funnits en dialog&quot;</title>
       <link>https://www.nt.se/sport/fotboll/artikel/bekraftar-intresse-fran-ifk-funnits-en-dialog/rmw92ynl</link>
@@ -789,22 +805,6 @@
       <pubDate>Mon, 02 Nov 2026 14:00:00 GMT</pubDate>
       <description>IFK var nära att vinna mot Malmö FF, men i den 93:e minuten kvitterade hemmalaget. Vi rapporterade direkt från matchen här.</description>
       <category>Norrköpings Tidningar</category>
-    </item>
-    <item>
-      <title>Årskort 2027: Vi kom hem – men vi är inte framme</title>
-      <link>https://ifknorrkoping.se/arskort-2027-vi-kom-hem-men-vi-ar-inte-framme/</link>
-      <guid isPermaLink="false">ifk-arskort-2027-vi-kom-hem-men-vi-ar-inte-framme</guid>
-      <pubDate>Mon, 02 Nov 2026 10:58:44 GMT</pubDate>
-      <description>Årskort 2027: Vi kom hem – men vi är inte framme</description>
-      <category>IFK Norrköping</category>
-    </item>
-    <item>
-      <title>Truppen mot Malmö FF</title>
-      <link>https://ifknorrkoping.se/truppen-mot-malmo-ff-16/</link>
-      <guid isPermaLink="false">ifk-truppen-mot-malmo-ff-16</guid>
-      <pubDate>Mon, 02 Nov 2026 10:56:19 GMT</pubDate>
-      <description>Truppen mot Malmö FF</description>
-      <category>IFK Norrköping</category>
     </item>
   </channel>
 </rss>
