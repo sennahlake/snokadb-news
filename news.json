@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T17:08:35.311Z",
-  "itemCount": 4795,
+  "generatedAt": "2026-12-05T23:12:50.132Z",
+  "itemCount": 4796,
   "sourceSummary": [
     {
       "source": "IFK Norrköping",
@@ -37,7 +37,7 @@
     },
     {
       "source": "TV4",
-      "count": 0,
+      "count": 1,
       "ok": true
     },
     {
@@ -68,6 +68,40 @@
     }
   ],
   "items": [
+    {
+      "id": "tv4-6wbfcv6l3k6eiu6rtosyed-kina-sluter-viktiga-avtal-med-nordkorea-vill-kapa-de-ryska-banden",
+      "title": "Kina sluter viktiga avtal med Nordkorea – vill kapa ryska banden",
+      "summary": "Under den nordkoreanske diktatorn Kim Jong-Uns statsbesök i Peking, som betecknas som det första officiella, slöts flera överenskommelser. Det rapporterar statliga kinesiska medier. Överenskommelserna gäller bland annat handel, gemensam infrastruktur och turism. Det ska även slutits avtal som handlar om att fördjupa det praktiska samarbetet länderna emellan, både ekonomiskt och politiskt. Kinaexpe",
+      "source": "TV4",
+      "sourceUrl": "https://www.tv4.se/sport/fotbollskanalen",
+      "articleUrl": "https://www.tv4.se/artikel/6wBfcv6l3K6eiU6RTOSYED/kina-sluter-viktiga-avtal-med-nordkorea-vill-kapa-de-ryska-banden",
+      "publishedAt": "2026-12-05T20:38:30.000Z",
+      "category": "Nyhet",
+      "tags": [
+        "Extern originalkälla",
+        "TV"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "TV4"
+      ],
+      "access": {
+        "type": "free",
+        "label": "Fri läsning"
+      },
+      "relevance": {
+        "level": "medium",
+        "score": 78,
+        "matchedBy": [
+          "Originalkälla",
+          "IFK i ingress"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "tv4"
+    },
     {
       "id": "nt-efter-de-turbulenta-aren-blev-inte-som-jag-hade-tankt-rgo55zpj",
       "title": "Efter de turbulenta åren: ”Blev inte som jag hade tänkt”",
