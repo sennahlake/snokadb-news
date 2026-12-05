@@ -1,7 +1,52 @@
 {
   "year": 2026,
-  "itemCount": 876,
+  "itemCount": 877,
   "items": [
+    {
+      "id": "nt-efter-de-turbulenta-aren-blev-inte-som-jag-hade-tankt-rgo55zpj",
+      "title": "Efter de turbulenta åren: ”Blev inte som jag hade tänkt”",
+      "summary": "Han var en av talangerna som tog sig upp genom IFK Norrköpings akademi och fick sitt allsvenska genombrott 2021. Men sedan dess har anfallaren Carl Björks karriär kantats av skador, klubbyten och ovisshet. Nu har han hittat en ny hemvist i division 1-klubben GIF Sundsvall. – Det känns skönt att ha hittat en stad och en klubb där jag kan landa, säger han.",
+      "source": "Norrköpings Tidningar",
+      "sourceUrl": "https://www.nt.se/sport/fotboll",
+      "articleUrl": "https://www.nt.se/sport/fotboll/artikel/efter-de-turbulenta-aren-blev-inte-som-jag-hade-tankt/rgo55zpj",
+      "publishedAt": "2026-12-05T12:00:00.000Z",
+      "category": "Lokal",
+      "tags": [
+        "Extern originalkälla",
+        "Lokal"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "NT"
+      ],
+      "access": {
+        "type": "paywalled",
+        "label": "Låst",
+        "allowWhenHidingPaywalled": true
+      },
+      "relevance": {
+        "level": "high",
+        "score": 88,
+        "matchedBy": [
+          "Originalkälla",
+          "Lokal originalkälla",
+          "IFK i ingress"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "nt",
+      "archiveRefs": [
+        {
+          "provider": "KB/Svenska tidningar",
+          "publication": "Norrköpings Tidningar",
+          "date": "2026-12-05",
+          "status": "expected",
+          "note": "Metadata sparad för framtida sökning i KB/Svenska tidningar."
+        }
+      ]
+    },
     {
       "id": "nt-hittade-tillbaka-pa-on-ett-av-de-basta-aren-i-mitt-liv-j82y09yj",
       "title": "Hittade tillbaka på ön: \"Ett av de bästa åren i mitt liv\"",
