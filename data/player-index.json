@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "itemCount": 973,
   "sides": {
-    "Herr": 778,
-    "Dam": 195
+    "Herr": 777,
+    "Dam": 196
   },
   "players": [
     {
@@ -3894,10 +3894,9 @@
     {
       "name": "Irmeli Jonsson",
       "slug": "irmeli-jonsson",
-      "side": "Herr",
+      "side": "Dam",
       "seasons": [
-        2021,
-        2023
+        2021
       ]
     },
     {
