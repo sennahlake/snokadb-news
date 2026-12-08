@@ -5,7 +5,23 @@
     <link>https://snokadb.se/nyheter</link>
     <description>Samlat nyhetsflöde för IFK Norrköping (metadata/länkar, inte fulltext).</description>
     <language>sv-se</language>
-    <lastBuildDate>Mon, 07 Dec 2026 19:41:13 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 14:25:00 GMT</lastBuildDate>
+    <item>
+      <title>IFK värvar från Mjällby</title>
+      <link>https://www.nt.se/sport/fotboll/artikel/forhandlingarna-klara-ifk-varvar-fran-mjallby/l78zp8wj</link>
+      <guid isPermaLink="false">nt-forhandlingarna-klara-ifk-varvar-fran-mjallby-l78zp8wj</guid>
+      <pubDate>Tue, 08 Dec 2026 14:25:00 GMT</pubDate>
+      <description>Här är nästa steg i IFK:s truppbygge inför den allsvenska återkomsten. Hugo Fagerberg är klar, enligt uppgifter till NT.</description>
+      <category>Norrköpings Tidningar</category>
+    </item>
+    <item>
+      <title>Så lottades cupens gruppspel – de ställs IFK mot i vår</title>
+      <link>https://www.nt.se/sport/fotboll/artikel/sa-lottades-svenska-cupens-gruppspel-de-stalls-ifk-mot-i-var/jo517g7l</link>
+      <guid isPermaLink="false">nt-sa-lottades-svenska-cupens-gruppspel-de-stalls-ifk-mot-i-var-jo517g7l</guid>
+      <pubDate>Tue, 08 Dec 2026 11:27:00 GMT</pubDate>
+      <description>Gruppspelet i svenska cupen är lottat. IFK-herrarna tampas på papperet främst med Hammarby om gruppsegern. För damerna väntar ett nytt derby mot Linköping.</description>
+      <category>Norrköpings Tidningar</category>
+    </item>
     <item>
       <title>Ny tröja, shop och stjärnor på plats – kom till Holmenhallen på onsdag</title>
       <link>https://ifknorrkoping.se/ny-troja-shop-och-stjarnor-pa-plats-kom-till-holmenhallen-pa-onsdag/</link>
@@ -788,22 +804,6 @@
       <guid isPermaLink="false">nt-faktorerna-bakom-trendbrottet-det-sager-jakligt-mycket-rxqyv4gj</guid>
       <pubDate>Tue, 03 Nov 2026 03:00:00 GMT</pubDate>
       <description>Ebba Handfast hyllar kollektivet och sista utposten. – Sofia har fått oförtjänt mycket skit, säger mittbacken.</description>
-      <category>Norrköpings Tidningar</category>
-    </item>
-    <item>
-      <title>Karlernäs efter krysset i Malmö: “Det är trots allt en bra prestation”</title>
-      <link>https://ifknorrkoping.se/karlernas-efter-krysset-i-malmo-det-ar-trots-allt-en-bra-prestation/</link>
-      <guid isPermaLink="false">ifk-karlernas-efter-krysset-i-malmo-det-ar-trots-allt-en-bra-prestation</guid>
-      <pubDate>Mon, 02 Nov 2026 21:08:18 GMT</pubDate>
-      <description>Karlernäs efter krysset i Malmö: “Det är trots allt en bra prestation”</description>
-      <category>IFK Norrköping</category>
-    </item>
-    <item>
-      <title>Hjerns tuffa slut: &quot;Det är väldigt brutalt att vara målvakt&quot;</title>
-      <link>https://www.nt.se/sport/fotboll/artikel/hjerns-tuffa-slut-det-ar-valdigt-brutalt-att-vara-malvakt/jn3m820r</link>
-      <guid isPermaLink="false">nt-hjerns-tuffa-slut-det-ar-valdigt-brutalt-att-vara-malvakt-jn3m820r</guid>
-      <pubDate>Mon, 02 Nov 2026 20:38:00 GMT</pubDate>
-      <description>Hon fick uppleva det brutalaste med att vara målvakt. Efteråt kom alla känslorna på en och samma gång. – Jag känner mig inte ensam i det utan har ett otroligt lag som stöttar mig, sa Sofia Hjern om straffen hon orsakade på övertid.</description>
       <category>Norrköpings Tidningar</category>
     </item>
   </channel>

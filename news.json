@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T21:48:15.849Z",
-  "itemCount": 4797,
+  "generatedAt": "2026-12-08T20:20:31.037Z",
+  "itemCount": 4799,
   "sourceSummary": [
     {
       "source": "IFK Norrköping",
-      "count": 30,
+      "count": 29,
       "ok": true
     },
     {
       "source": "Norrköpings Tidningar",
-      "count": 0,
+      "count": 2,
       "ok": true
     },
     {
@@ -37,7 +37,7 @@
     },
     {
       "source": "TV4",
-      "count": 1,
+      "count": 0,
       "ok": true
     },
     {
@@ -68,6 +68,107 @@
     }
   ],
   "items": [
+    {
+      "id": "nt-forhandlingarna-klara-ifk-varvar-fran-mjallby-l78zp8wj",
+      "title": "IFK värvar från Mjällby",
+      "summary": "Här är nästa steg i IFK:s truppbygge inför den allsvenska återkomsten. Hugo Fagerberg är klar, enligt uppgifter till NT.",
+      "source": "Norrköpings Tidningar",
+      "sourceUrl": "https://www.nt.se/sport/fotboll",
+      "articleUrl": "https://www.nt.se/sport/fotboll/artikel/forhandlingarna-klara-ifk-varvar-fran-mjallby/l78zp8wj",
+      "publishedAt": "2026-12-08T14:25:00.000Z",
+      "category": "Lokal",
+      "tags": [
+        "Extern originalkälla",
+        "Lokal",
+        "Herr"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "NT"
+      ],
+      "access": {
+        "type": "paywalled",
+        "label": "Låst",
+        "allowWhenHidingPaywalled": true
+      },
+      "relevance": {
+        "level": "high",
+        "score": 92,
+        "matchedBy": [
+          "Originalkälla",
+          "Lokal originalkälla",
+          "Kopplad spelare"
+        ]
+      },
+      "players": [
+        {
+          "name": "Hugo Fagerberg",
+          "slug": "hugo-fagerberg",
+          "side": "Herr",
+          "relation": "current",
+          "currentSeason": 2026,
+          "seasons": [
+            2026
+          ]
+        }
+      ],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "nt",
+      "archiveRefs": [
+        {
+          "provider": "KB/Svenska tidningar",
+          "publication": "Norrköpings Tidningar",
+          "date": "2026-12-08",
+          "status": "expected",
+          "note": "Metadata sparad för framtida sökning i KB/Svenska tidningar."
+        }
+      ]
+    },
+    {
+      "id": "nt-sa-lottades-svenska-cupens-gruppspel-de-stalls-ifk-mot-i-var-jo517g7l",
+      "title": "Så lottades cupens gruppspel – de ställs IFK mot i vår",
+      "summary": "Gruppspelet i svenska cupen är lottat. IFK-herrarna tampas på papperet främst med Hammarby om gruppsegern. För damerna väntar ett nytt derby mot Linköping.",
+      "source": "Norrköpings Tidningar",
+      "sourceUrl": "https://www.nt.se/sport/fotboll",
+      "articleUrl": "https://www.nt.se/sport/fotboll/artikel/sa-lottades-svenska-cupens-gruppspel-de-stalls-ifk-mot-i-var/jo517g7l",
+      "publishedAt": "2026-12-08T11:27:00.000Z",
+      "category": "Lokal",
+      "tags": [
+        "Extern originalkälla",
+        "Lokal"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "NT"
+      ],
+      "access": {
+        "type": "paywalled",
+        "label": "Låst",
+        "allowWhenHidingPaywalled": true
+      },
+      "relevance": {
+        "level": "high",
+        "score": 88,
+        "matchedBy": [
+          "Originalkälla",
+          "Lokal originalkälla"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "nt",
+      "archiveRefs": [
+        {
+          "provider": "KB/Svenska tidningar",
+          "publication": "Norrköpings Tidningar",
+          "date": "2026-12-08",
+          "status": "expected",
+          "note": "Metadata sparad för framtida sökning i KB/Svenska tidningar."
+        }
+      ]
+    },
     {
       "id": "ifk-ny-troja-shop-och-stjarnor-pa-plats-kom-till-holmenhallen-pa-onsdag",
       "title": "Ny tröja, shop och stjärnor på plats – kom till Holmenhallen på onsdag",
