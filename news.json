@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T20:20:31.037Z",
-  "itemCount": 4799,
+  "generatedAt": "2026-12-09T05:39:50.270Z",
+  "itemCount": 4800,
   "sourceSummary": [
     {
       "source": "IFK Norrköping",
-      "count": 29,
+      "count": 30,
       "ok": true
     },
     {
       "source": "Norrköpings Tidningar",
-      "count": 2,
+      "count": 3,
       "ok": true
     },
     {
@@ -68,6 +68,73 @@
     }
   ],
   "items": [
+    {
+      "id": "nt-ifks-sportchef-bara-kommit-ett-konkret-bud-rxq908gj",
+      "title": "IFK:s sportchef: \"Bara kommit ett konkret bud\"",
+      "summary": "IFK säkrar en fortsättning för målvakten Hugo Fagerberg. Och kommer ha ledarstaben intakt nästa år. Man har även nobbat ett bud på Noel Sernelius. – Det har kraftfullt nekats, säger sportchefen Henrik Jurelius.",
+      "source": "Norrköpings Tidningar",
+      "sourceUrl": "https://www.nt.se/sport/fotboll",
+      "articleUrl": "https://www.nt.se/sport/fotboll/artikel/ifks-sportchef-bara-kommit-ett-konkret-bud/rxq908gj",
+      "publishedAt": "2026-12-09T02:00:00.000Z",
+      "category": "Lokal",
+      "tags": [
+        "Extern originalkälla",
+        "Lokal",
+        "Herr"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "NT"
+      ],
+      "access": {
+        "type": "paywalled",
+        "label": "Låst",
+        "allowWhenHidingPaywalled": true
+      },
+      "relevance": {
+        "level": "high",
+        "score": 92,
+        "matchedBy": [
+          "Originalkälla",
+          "Lokal originalkälla",
+          "Kopplad spelare"
+        ]
+      },
+      "players": [
+        {
+          "name": "Hugo Fagerberg",
+          "slug": "hugo-fagerberg",
+          "side": "Herr",
+          "relation": "current",
+          "currentSeason": 2026,
+          "seasons": [
+            2026
+          ]
+        },
+        {
+          "name": "Noel Sernelius",
+          "slug": "noel-sernelius",
+          "side": "Herr",
+          "relation": "current",
+          "currentSeason": 2026,
+          "seasons": [
+            2026
+          ]
+        }
+      ],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "nt",
+      "archiveRefs": [
+        {
+          "provider": "KB/Svenska tidningar",
+          "publication": "Norrköpings Tidningar",
+          "date": "2026-12-09",
+          "status": "expected",
+          "note": "Metadata sparad för framtida sökning i KB/Svenska tidningar."
+        }
+      ]
+    },
     {
       "id": "nt-forhandlingarna-klara-ifk-varvar-fran-mjallby-l78zp8wj",
       "title": "IFK värvar från Mjällby",

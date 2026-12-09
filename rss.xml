@@ -5,7 +5,15 @@
     <link>https://snokadb.se/nyheter</link>
     <description>Samlat nyhetsflöde för IFK Norrköping (metadata/länkar, inte fulltext).</description>
     <language>sv-se</language>
-    <lastBuildDate>Tue, 08 Dec 2026 14:25:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 02:00:00 GMT</lastBuildDate>
+    <item>
+      <title>IFK:s sportchef: &quot;Bara kommit ett konkret bud&quot;</title>
+      <link>https://www.nt.se/sport/fotboll/artikel/ifks-sportchef-bara-kommit-ett-konkret-bud/rxq908gj</link>
+      <guid isPermaLink="false">nt-ifks-sportchef-bara-kommit-ett-konkret-bud-rxq908gj</guid>
+      <pubDate>Wed, 09 Dec 2026 02:00:00 GMT</pubDate>
+      <description>IFK säkrar en fortsättning för målvakten Hugo Fagerberg. Och kommer ha ledarstaben intakt nästa år. Man har även nobbat ett bud på Noel Sernelius. – Det har kraftfullt nekats, säger sportchefen Henrik Jurelius.</description>
+      <category>Norrköpings Tidningar</category>
+    </item>
     <item>
       <title>IFK värvar från Mjällby</title>
       <link>https://www.nt.se/sport/fotboll/artikel/forhandlingarna-klara-ifk-varvar-fran-mjallby/l78zp8wj</link>
@@ -797,14 +805,6 @@
       <pubDate>Tue, 03 Nov 2026 12:11:06 GMT</pubDate>
       <description>Från ett hotell i Malmö diskuterar Christer Gustafson och Eric Persson senaste nytt från IFK-lägret. Damernas gastkramande slutstrid, Stefan Hellbergs påverkan och veteranens nytta. Dessutom svåra Christoffer Nyman-ekvationen.</description>
       <category>Studio Peking</category>
-    </item>
-    <item>
-      <title>Faktorerna bakom trendbrottet: &quot;Det säger jäkligt mycket&quot;</title>
-      <link>https://www.nt.se/sport/fotboll/artikel/faktorerna-bakom-trendbrottet-det-sager-jakligt-mycket/rxqyv4gj</link>
-      <guid isPermaLink="false">nt-faktorerna-bakom-trendbrottet-det-sager-jakligt-mycket-rxqyv4gj</guid>
-      <pubDate>Tue, 03 Nov 2026 03:00:00 GMT</pubDate>
-      <description>Ebba Handfast hyllar kollektivet och sista utposten. – Sofia har fått oförtjänt mycket skit, säger mittbacken.</description>
-      <category>Norrköpings Tidningar</category>
     </item>
   </channel>
 </rss>
