@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T05:39:50.270Z",
-  "itemCount": 4800,
+  "generatedAt": "2026-12-09T20:44:25.087Z",
+  "itemCount": 4804,
   "sourceSummary": [
     {
       "source": "IFK Norrköping",
@@ -10,7 +10,7 @@
     },
     {
       "source": "Norrköpings Tidningar",
-      "count": 3,
+      "count": 0,
       "ok": true
     },
     {
@@ -58,16 +58,172 @@
     },
     {
       "source": "Studio Peking",
-      "count": 153,
+      "count": 154,
       "ok": true
     },
     {
       "source": "Gate Upp och Gate Ner",
-      "count": 300,
+      "count": 301,
       "ok": true
     }
   ],
   "items": [
+    {
+      "id": "ifk-forsasongstrojan-ar-har",
+      "title": "Försäsongströjan är här!",
+      "summary": "Försäsongströjan är här!",
+      "source": "IFK Norrköping",
+      "sourceUrl": "https://ifknorrkoping.se/nyheter/",
+      "articleUrl": "https://ifknorrkoping.se/forsasongstrojan-ar-har/",
+      "publishedAt": "2026-12-09T15:53:22.000Z",
+      "category": "Officiellt",
+      "tags": [
+        "Officiellt"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "Officiellt"
+      ],
+      "access": {
+        "type": "free",
+        "label": "Fri läsning"
+      },
+      "relevance": {
+        "level": "high",
+        "score": 100,
+        "matchedBy": [
+          "Originalkälla",
+          "Officiell klubbkälla"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "ifk"
+    },
+    {
+      "id": "studio-peking-eldar-abdulic-gastar-igen",
+      "title": "Eldar Abdulic gästar – igen",
+      "summary": "I början av 2026 pratade Eldar Abdulic öppenhjärtigt i Studio Peking. Nu är Pekings succétränare tillbaka för att sammanfatta superettansäsongen. I avsnittet betar vi av en lång rad ämnen – exempelvis Noel Sernelius framtid, spelarna som kan överraska i allsvenskan och årets största rubriker. Medverkande reportrar: Christer Gustafson och Eric Persson.",
+      "source": "Studio Peking",
+      "sourceUrl": "https://poddtoppen.se/podcast/1738623973/studio-peking",
+      "articleUrl": "https://pod.space/studiopeking/eldar-abdulic-gastar-igen",
+      "publishedAt": "2026-12-09T14:01:02.000Z",
+      "category": "Podd",
+      "tags": [
+        "Extern originalkälla",
+        "Podd",
+        "Supporter",
+        "Herr"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "Studio Peking",
+        "Podd",
+        "Supporter"
+      ],
+      "access": {
+        "type": "free",
+        "label": "Fri lyssning"
+      },
+      "relevance": {
+        "level": "high",
+        "score": 94,
+        "matchedBy": [
+          "Originalkälla",
+          "IFK-podd",
+          "IFK i ingress",
+          "Kopplad spelare"
+        ]
+      },
+      "players": [
+        {
+          "name": "Noel Sernelius",
+          "slug": "noel-sernelius",
+          "side": "Herr",
+          "relation": "current",
+          "currentSeason": 2026,
+          "seasons": [
+            2026
+          ]
+        }
+      ],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "studio-peking"
+    },
+    {
+      "id": "gate-upp-gate-ner-300-att-hylla-sig-sjalv-efterfester-och-judas-kortet",
+      "title": "#300\"Att hylla sig själv, Efterfester och judas-kortet?\"",
+      "summary": "#300\"Att hylla sig själv, Efterfester och judas-kortet?\"",
+      "source": "Gate Upp och Gate Ner",
+      "sourceUrl": "https://poddtoppen.se/podcast/1619327870/gate-upp-gate-ner",
+      "articleUrl": "https://podcasters.spotify.com/pod/show/gate-upp-och-gate-ner/episodes/300Att-hylla-sig-sjlv--Efterfester-och-judas-kortet-e3tq053",
+      "publishedAt": "2026-12-09T12:04:52.000Z",
+      "category": "Podd",
+      "tags": [
+        "Extern originalkälla",
+        "Podd",
+        "Supporter"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "Gate Upp och Gate Ner",
+        "GUGN",
+        "Podd",
+        "Supporter"
+      ],
+      "access": {
+        "type": "free",
+        "label": "Fri lyssning"
+      },
+      "relevance": {
+        "level": "high",
+        "score": 90,
+        "matchedBy": [
+          "Originalkälla",
+          "IFK-podd"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "gate-upp-gate-ner"
+    },
+    {
+      "id": "ifk-sa-har-spelar-ifk-i-cupen-2027",
+      "title": "Så här spelar IFK i cupen 2027",
+      "summary": "Så här spelar IFK i cupen 2027",
+      "source": "IFK Norrköping",
+      "sourceUrl": "https://ifknorrkoping.se/nyheter/",
+      "articleUrl": "https://ifknorrkoping.se/sa-har-spelar-ifk-i-cupen-2027/",
+      "publishedAt": "2026-12-09T09:05:39.000Z",
+      "category": "Officiellt",
+      "tags": [
+        "Officiellt"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "Officiellt"
+      ],
+      "access": {
+        "type": "free",
+        "label": "Fri läsning"
+      },
+      "relevance": {
+        "level": "high",
+        "score": 100,
+        "matchedBy": [
+          "Originalkälla",
+          "Officiell klubbkälla",
+          "IFK i artikel-URL"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "ifk"
+    },
     {
       "id": "nt-ifks-sportchef-bara-kommit-ett-konkret-bud-rxq908gj",
       "title": "IFK:s sportchef: \"Bara kommit ett konkret bud\"",
