@@ -5,7 +5,31 @@
     <link>https://snokadb.se/nyheter</link>
     <description>Samlat nyhetsflöde för IFK Norrköping (metadata/länkar, inte fulltext).</description>
     <language>sv-se</language>
-    <lastBuildDate>Wed, 09 Dec 2026 15:53:22 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 10:56:00 GMT</lastBuildDate>
+    <item>
+      <title>IFK-chefen efter uppbrottet: &quot;Vi har starka kandidater&quot;</title>
+      <link>https://www.nt.se/sport/fotboll/artikel/ifk-chefen-efter-uppbrottet-vi-har-starka-kandidater/jp984z7l</link>
+      <guid isPermaLink="false">nt-ifk-chefen-efter-uppbrottet-vi-har-starka-kandidater-jp984z7l</guid>
+      <pubDate>Thu, 10 Dec 2026 10:56:00 GMT</pubDate>
+      <description>Ut med sportchefen Dennis Popperyd och in med en manager. IFK tar ett omtag kring damlaget. – Det här är en naturlig konsekvens, säger klubbdirektören André Skagervik till NT.</description>
+      <category>Norrköpings Tidningar</category>
+    </item>
+    <item>
+      <title>Klart: Sportchefen lämnar IFK</title>
+      <link>https://www.nt.se/sport/fotboll/artikel/klart-sportchefen-lamnar-ifk-/r1wnxgpl</link>
+      <guid isPermaLink="false">nt-klart-sportchefen-lamnar-ifk-r1wnxgpl</guid>
+      <pubDate>Thu, 10 Dec 2026 10:03:00 GMT</pubDate>
+      <description>NT:s avslöjande har blivit bekräftat. Dennis Popperyd lämnar IFK – som omorganiserar i damverksamheten. Klubben är på jakt efter en manager.</description>
+      <category>Norrköpings Tidningar</category>
+    </item>
+    <item>
+      <title>IFK Norrköping och Dennis Popperyd går skilda vägar</title>
+      <link>https://ifknorrkoping.se/ifk-norrkoping-och-dennis-popperyd-gar-skilda-vagar/</link>
+      <guid isPermaLink="false">ifk-ifk-norrkoping-och-dennis-popperyd-gar-skilda-vagar</guid>
+      <pubDate>Thu, 10 Dec 2026 09:59:25 GMT</pubDate>
+      <description>IFK Norrköping och Dennis Popperyd går skilda vägar</description>
+      <category>IFK Norrköping</category>
+    </item>
     <item>
       <title>Försäsongströjan är här!</title>
       <link>https://ifknorrkoping.se/forsasongstrojan-ar-har/</link>
@@ -780,30 +804,6 @@
       <guid isPermaLink="false">nt-ifk-truppens-sista-resa-ihop-en-sjal-man-kan-ta-pa-rky16zxj</guid>
       <pubDate>Fri, 06 Nov 2026 17:30:00 GMT</pubDate>
       <description>Flera har pratat om att IFK-truppen 2026 har något extra. Under fredagen ger sig laget av på säsongens sista färd tillsammans. – Jag tror också att jag kommer börja känna det känslosamma i att det är sista bortaresan vi gör ihop, säger Eldar Abdulic.</description>
-      <category>Norrköpings Tidningar</category>
-    </item>
-    <item>
-      <title>Schema för säsongens sista match och firandet</title>
-      <link>https://ifknorrkoping.se/schema-for-sasongens-sista-match-och-firandet/</link>
-      <guid isPermaLink="false">ifk-schema-for-sasongens-sista-match-och-firandet</guid>
-      <pubDate>Fri, 06 Nov 2026 13:08:14 GMT</pubDate>
-      <description>Schema för säsongens sista match och firandet</description>
-      <category>IFK Norrköping</category>
-    </item>
-    <item>
-      <title>Så ser IFK:s festplaner ut: Krunegård gästar</title>
-      <link>https://www.nt.se/sport/fotboll/artikel/krunegard-pa-parken-firar-ifk-riktig-pangkvall/r0eg29dj</link>
-      <guid isPermaLink="false">nt-krunegard-pa-parken-firar-ifk-riktig-pangkvall-r0eg29dj</guid>
-      <pubDate>Fri, 06 Nov 2026 10:50:00 GMT</pubDate>
-      <description>Avancemanget ska firas. Då får IFK besök av Markus Krunegård. – Det kan bli en riktig pangkväll, säger IFK:s Fabian Jansson.</description>
-      <category>Norrköpings Tidningar</category>
-    </item>
-    <item>
-      <title>&quot;IFK-spelaren börjar se ut som fjolårets nyckelpjäs igen&quot;</title>
-      <link>https://www.nt.se/sport/fotboll/artikel/ifk-spelaren-borjar-se-ut-som-fjolarets-nyckelpjas-igen/r5p7d8nj</link>
-      <guid isPermaLink="false">nt-ifk-spelaren-borjar-se-ut-som-fjolarets-nyckelpjas-igen-r5p7d8nj</guid>
-      <pubDate>Fri, 06 Nov 2026 03:00:00 GMT</pubDate>
-      <description>Försvarsretorik, derby della Popperyd och spelare som steppat upp. Eric Persson och Christer Gustafson, reportrar och krönikörer på NT, svarar på tre frågor om det damallsvenska bottendramat.</description>
       <category>Norrköpings Tidningar</category>
     </item>
   </channel>
