@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T03:21:28.626Z",
-  "itemCount": 4807,
+  "generatedAt": "2026-12-11T20:46:41.081Z",
+  "itemCount": 4810,
   "sourceSummary": [
     {
       "source": "IFK Norrköping",
@@ -68,6 +68,141 @@
     }
   ],
   "items": [
+    {
+      "id": "nt-bekraftat-malvakten-har-skrivit-pa-for-ifk-rexg7d5l",
+      "title": "Bekräftat: Målvakten har skrivit på för IFK",
+      "summary": "Kontraktet med Mjällby är ett minne blott. Nu ska Hugo Fagerberg tillhöra IFK på riktigt.",
+      "source": "Norrköpings Tidningar",
+      "sourceUrl": "https://www.nt.se/sport/fotboll",
+      "articleUrl": "https://www.nt.se/sport/fotboll/artikel/bekraftat-malvakten-har-skrivit-pa-for-ifk/rexg7d5l",
+      "publishedAt": "2026-12-11T10:06:00.000Z",
+      "category": "Lokal",
+      "tags": [
+        "Extern originalkälla",
+        "Lokal",
+        "Herr"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "NT"
+      ],
+      "access": {
+        "type": "paywalled",
+        "label": "Låst",
+        "allowWhenHidingPaywalled": true
+      },
+      "relevance": {
+        "level": "high",
+        "score": 92,
+        "matchedBy": [
+          "Originalkälla",
+          "Lokal originalkälla",
+          "Kopplad spelare"
+        ]
+      },
+      "players": [
+        {
+          "name": "Hugo Fagerberg",
+          "slug": "hugo-fagerberg",
+          "side": "Herr",
+          "relation": "current",
+          "currentSeason": 2026,
+          "seasons": [
+            2026
+          ]
+        }
+      ],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "nt",
+      "archiveRefs": [
+        {
+          "provider": "KB/Svenska tidningar",
+          "publication": "Norrköpings Tidningar",
+          "date": "2026-12-11",
+          "status": "expected",
+          "note": "Metadata sparad för framtida sökning i KB/Svenska tidningar."
+        }
+      ]
+    },
+    {
+      "id": "ifk-hugo-klar-for-tre-ar-pa-parken-det-kandes-ratt-direkt",
+      "title": "Hugo klar för tre år på Parken – “Det kändes rätt direkt…”",
+      "summary": "Hugo klar för tre år på Parken – “Det kändes rätt direkt…”",
+      "source": "IFK Norrköping",
+      "sourceUrl": "https://ifknorrkoping.se/nyheter/",
+      "articleUrl": "https://ifknorrkoping.se/hugo-klar-for-tre-ar-pa-parken-det-kandes-ratt-direkt/",
+      "publishedAt": "2026-12-11T09:01:51.000Z",
+      "category": "Officiellt",
+      "tags": [
+        "Officiellt"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "Officiellt"
+      ],
+      "access": {
+        "type": "free",
+        "label": "Fri läsning"
+      },
+      "relevance": {
+        "level": "high",
+        "score": 100,
+        "matchedBy": [
+          "Originalkälla",
+          "Officiell klubbkälla"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "ifk"
+    },
+    {
+      "id": "nt-ifks-lyckliga-stab-kommit-varandra-valdigt-nara-l78zx1xj",
+      "title": "IFK:s lyckliga stab: \"Kommit varandra väldigt nära\"",
+      "summary": "Fikastunder, middagar och den så kallade ledarbollen. IFK:s sammansvetsade tränarstab förväntas bli intakt i allsvenskan. – Jag tror att kontinuitet är en nyckelfaktor, säger Eldar Abdulic.",
+      "source": "Norrköpings Tidningar",
+      "sourceUrl": "https://www.nt.se/sport/fotboll",
+      "articleUrl": "https://www.nt.se/sport/fotboll/artikel/ifks-lyckliga-stab-kommit-varandra-valdigt-nara/l78zx1xj",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "category": "Lokal",
+      "tags": [
+        "Extern originalkälla",
+        "Lokal",
+        "Herr"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "NT"
+      ],
+      "access": {
+        "type": "paywalled",
+        "label": "Låst",
+        "allowWhenHidingPaywalled": true
+      },
+      "relevance": {
+        "level": "high",
+        "score": 88,
+        "matchedBy": [
+          "Originalkälla",
+          "Lokal originalkälla"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "nt",
+      "archiveRefs": [
+        {
+          "provider": "KB/Svenska tidningar",
+          "publication": "Norrköpings Tidningar",
+          "date": "2026-12-11",
+          "status": "expected",
+          "note": "Metadata sparad för framtida sökning i KB/Svenska tidningar."
+        }
+      ]
+    },
     {
       "id": "nt-ifk-chefen-efter-uppbrottet-vi-har-starka-kandidater-jp984z7l",
       "title": "IFK-chefen efter uppbrottet: \"Vi har starka kandidater\"",

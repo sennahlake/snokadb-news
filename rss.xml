@@ -5,7 +5,31 @@
     <link>https://snokadb.se/nyheter</link>
     <description>Samlat nyhetsflöde för IFK Norrköping (metadata/länkar, inte fulltext).</description>
     <language>sv-se</language>
-    <lastBuildDate>Thu, 10 Dec 2026 10:56:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 10:06:00 GMT</lastBuildDate>
+    <item>
+      <title>Bekräftat: Målvakten har skrivit på för IFK</title>
+      <link>https://www.nt.se/sport/fotboll/artikel/bekraftat-malvakten-har-skrivit-pa-for-ifk/rexg7d5l</link>
+      <guid isPermaLink="false">nt-bekraftat-malvakten-har-skrivit-pa-for-ifk-rexg7d5l</guid>
+      <pubDate>Fri, 11 Dec 2026 10:06:00 GMT</pubDate>
+      <description>Kontraktet med Mjällby är ett minne blott. Nu ska Hugo Fagerberg tillhöra IFK på riktigt.</description>
+      <category>Norrköpings Tidningar</category>
+    </item>
+    <item>
+      <title>Hugo klar för tre år på Parken – “Det kändes rätt direkt…”</title>
+      <link>https://ifknorrkoping.se/hugo-klar-for-tre-ar-pa-parken-det-kandes-ratt-direkt/</link>
+      <guid isPermaLink="false">ifk-hugo-klar-for-tre-ar-pa-parken-det-kandes-ratt-direkt</guid>
+      <pubDate>Fri, 11 Dec 2026 09:01:51 GMT</pubDate>
+      <description>Hugo klar för tre år på Parken – “Det kändes rätt direkt…”</description>
+      <category>IFK Norrköping</category>
+    </item>
+    <item>
+      <title>IFK:s lyckliga stab: &quot;Kommit varandra väldigt nära&quot;</title>
+      <link>https://www.nt.se/sport/fotboll/artikel/ifks-lyckliga-stab-kommit-varandra-valdigt-nara/l78zx1xj</link>
+      <guid isPermaLink="false">nt-ifks-lyckliga-stab-kommit-varandra-valdigt-nara-l78zx1xj</guid>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 GMT</pubDate>
+      <description>Fikastunder, middagar och den så kallade ledarbollen. IFK:s sammansvetsade tränarstab förväntas bli intakt i allsvenskan. – Jag tror att kontinuitet är en nyckelfaktor, säger Eldar Abdulic.</description>
+      <category>Norrköpings Tidningar</category>
+    </item>
     <item>
       <title>IFK-chefen efter uppbrottet: &quot;Vi har starka kandidater&quot;</title>
       <link>https://www.nt.se/sport/fotboll/artikel/ifk-chefen-efter-uppbrottet-vi-har-starka-kandidater/jp984z7l</link>
@@ -780,30 +804,6 @@
       <guid isPermaLink="false">nt-ifk-avslutar-sasongen-i-topp-jubel-nar-slutsignalen-ljuder-rgo6vm7j</guid>
       <pubDate>Sat, 07 Nov 2026 05:00:00 GMT</pubDate>
       <description>Säsongens sista match. Då väntar ett stort bortafölje och fest på hemresan. Följ allt från säsongsavslutningen i Värnamo.</description>
-      <category>Norrköpings Tidningar</category>
-    </item>
-    <item>
-      <title>LIVE: IFK avslutar säsongen i topp – jubel vid slutsignal</title>
-      <link>https://www.nt.se/sport/fotboll/artikel/curvan-just-nu-har-drar-stora-partyt-igang-i-kvall-/rgo6vm7j</link>
-      <guid isPermaLink="false">nt-curvan-just-nu-har-drar-stora-partyt-igang-i-kvall-rgo6vm7j</guid>
-      <pubDate>Sat, 07 Nov 2026 05:00:00 GMT</pubDate>
-      <description>Säsongens sista match. Då väntar ett stort bortafölje och fest på hemresan. Följ allt från säsongsavslutningen i Värnamo.</description>
-      <category>Norrköpings Tidningar</category>
-    </item>
-    <item>
-      <title>Så var festen på Parken när IFK firade allsvenska platsen</title>
-      <link>https://www.nt.se/sport/fotboll/artikel/sa-var-festen-pa-parken-nar-ifk-firade-allsvenska-platsen/rgo6vm7j</link>
-      <guid isPermaLink="false">nt-sa-var-festen-pa-parken-nar-ifk-firade-allsvenska-platsen-rgo6vm7j</guid>
-      <pubDate>Sat, 07 Nov 2026 05:00:00 GMT</pubDate>
-      <description>IFK avslutade säsongen med seger inför 1200 IFK-supportrar i Värnamo. När matchen var slut började det stora firandet, hela vägen till Curva Nordahl. NT var med hela dagen – och kvällen. Här kan du återuppleva allt som hände under den här historiska lördagen.</description>
-      <category>Norrköpings Tidningar</category>
-    </item>
-    <item>
-      <title>IFK-truppens sista resa: &quot;En själ man kan ta på&quot;</title>
-      <link>https://www.nt.se/sport/fotboll/artikel/ifk-truppens-sista-resa-ihop-en-sjal-man-kan-ta-pa/rky16zxj</link>
-      <guid isPermaLink="false">nt-ifk-truppens-sista-resa-ihop-en-sjal-man-kan-ta-pa-rky16zxj</guid>
-      <pubDate>Fri, 06 Nov 2026 17:30:00 GMT</pubDate>
-      <description>Flera har pratat om att IFK-truppen 2026 har något extra. Under fredagen ger sig laget av på säsongens sista färd tillsammans. – Jag tror också att jag kommer börja känna det känslosamma i att det är sista bortaresan vi gör ihop, säger Eldar Abdulic.</description>
       <category>Norrköpings Tidningar</category>
     </item>
   </channel>
