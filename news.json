@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T20:46:41.081Z",
-  "itemCount": 4810,
+  "generatedAt": "2026-12-12T11:00:35.813Z",
+  "itemCount": 4811,
   "sourceSummary": [
     {
       "source": "IFK Norrköping",
@@ -10,7 +10,7 @@
     },
     {
       "source": "Norrköpings Tidningar",
-      "count": 2,
+      "count": 1,
       "ok": true
     },
     {
@@ -68,6 +68,63 @@
     }
   ],
   "items": [
+    {
+      "id": "nt-langre-ifran-a-laget-efter-debuten-manga-hjarnspoken-r1wnmoxl",
+      "title": "Längre ifrån A-laget efter debuten: \"Många hjärnspöken\"",
+      "summary": "William Bergman fortsätter ösa in akademimål, men efter den allsvenska entrén har 18-åringen behövt lösa mentala knutar. Nu ska forwardens IFK-framtid diskuteras. – Det är ingen stress att dra härifrån, säger han.",
+      "source": "Norrköpings Tidningar",
+      "sourceUrl": "https://www.nt.se/sport/fotboll",
+      "articleUrl": "https://www.nt.se/sport/fotboll/artikel/langre-ifran-a-laget-efter-debuten-manga-hjarnspoken/r1wnmoxl",
+      "publishedAt": "2026-12-12T08:00:00.000Z",
+      "category": "Lokal",
+      "tags": [
+        "Extern originalkälla",
+        "Lokal",
+        "Herr"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "NT"
+      ],
+      "access": {
+        "type": "paywalled",
+        "label": "Låst",
+        "allowWhenHidingPaywalled": true
+      },
+      "relevance": {
+        "level": "high",
+        "score": 92,
+        "matchedBy": [
+          "Originalkälla",
+          "Lokal originalkälla",
+          "Kopplad spelare"
+        ]
+      },
+      "players": [
+        {
+          "name": "William Bergman",
+          "slug": "william-bergman",
+          "side": "Herr",
+          "relation": "current",
+          "currentSeason": 2026,
+          "seasons": [
+            2026
+          ]
+        }
+      ],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "nt",
+      "archiveRefs": [
+        {
+          "provider": "KB/Svenska tidningar",
+          "publication": "Norrköpings Tidningar",
+          "date": "2026-12-12",
+          "status": "expected",
+          "note": "Metadata sparad för framtida sökning i KB/Svenska tidningar."
+        }
+      ]
+    },
     {
       "id": "nt-bekraftat-malvakten-har-skrivit-pa-for-ifk-rexg7d5l",
       "title": "Bekräftat: Målvakten har skrivit på för IFK",
