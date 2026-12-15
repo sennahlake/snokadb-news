@@ -1,7 +1,167 @@
 {
   "year": 2026,
-  "itemCount": 893,
+  "itemCount": 897,
   "items": [
+    {
+      "id": "studio-peking-martin-gyllix-och-andre-skagervik",
+      "title": "Martin Gyllix och André Skagervik",
+      "summary": "I årets sista avsnitt gästas vi av två makthavare i IFK Norrköping: Martin Gyllix och André Skagervik. Avsnittet berör en lång rad samtalsämnen. Bland annat tillsättningen av Taylor Townsend som manager, arenanamnet och hur herrbygget ska försöka hävda sig i allsvenskan. Ordföranden kommer dessutom med frän kritik mot Elitfotboll Dam och klubbdirektören ger konkreta exempel på hur strategin ser ut",
+      "source": "Studio Peking",
+      "sourceUrl": "https://poddtoppen.se/podcast/1738623973/studio-peking",
+      "articleUrl": "https://pod.space/studiopeking/martin-gyllix-och-andre-skagervik",
+      "publishedAt": "2026-12-15T04:00:00.000Z",
+      "category": "Podd",
+      "tags": [
+        "Extern originalkälla",
+        "Podd",
+        "Supporter",
+        "Herr"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "Studio Peking",
+        "Podd",
+        "Supporter"
+      ],
+      "access": {
+        "type": "free",
+        "label": "Fri lyssning"
+      },
+      "relevance": {
+        "level": "high",
+        "score": 90,
+        "matchedBy": [
+          "Originalkälla",
+          "IFK-podd",
+          "IFK i ingress"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "studio-peking"
+    },
+    {
+      "id": "nt-ifk-cheferna-efter-rockaden-finns-ett-skyddsnat-r1wn1g3l",
+      "title": "IFK-cheferna efter rockaden: \"Finns ett skyddsnät\"",
+      "summary": "Taylor Townsend, 32, har hunnit med en del som spelare och tränare. Men vid förhandlingsbordet är IFK:s nya manager oerfaren. – Det har vi tagit med i kalkylen, säger ordföranden Martin Gyllix.",
+      "source": "Norrköpings Tidningar",
+      "sourceUrl": "https://www.nt.se/sport/fotboll",
+      "articleUrl": "https://www.nt.se/sport/fotboll/artikel/ifk-cheferna-efter-rockaden-finns-ett-skyddsnat/r1wn1g3l",
+      "publishedAt": "2026-12-14T18:52:00.000Z",
+      "category": "Lokal",
+      "tags": [
+        "Extern originalkälla",
+        "Lokal"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "NT"
+      ],
+      "access": {
+        "type": "paywalled",
+        "label": "Låst",
+        "allowWhenHidingPaywalled": true
+      },
+      "relevance": {
+        "level": "high",
+        "score": 88,
+        "matchedBy": [
+          "Originalkälla",
+          "Lokal originalkälla"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "nt",
+      "archiveRefs": [
+        {
+          "provider": "KB/Svenska tidningar",
+          "publication": "Norrköpings Tidningar",
+          "date": "2026-12-14",
+          "status": "expected",
+          "note": "Metadata sparad för framtida sökning i KB/Svenska tidningar."
+        }
+      ]
+    },
+    {
+      "id": "nt-ifks-drag-hon-tar-over-som-manager-jdqgx28r",
+      "title": "IFK:s drag: Hon tar över som manager",
+      "summary": "Taylor Townsend klättrar rejält på IFK-stegen. Nu blir hon damlagets nya manager.",
+      "source": "Norrköpings Tidningar",
+      "sourceUrl": "https://www.nt.se/sport/fotboll",
+      "articleUrl": "https://www.nt.se/sport/fotboll/artikel/ifks-drag-hon-tar-over-som-manager/jdqgx28r",
+      "publishedAt": "2026-12-14T14:14:00.000Z",
+      "category": "Lokal",
+      "tags": [
+        "Extern originalkälla",
+        "Lokal"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "NT"
+      ],
+      "access": {
+        "type": "paywalled",
+        "label": "Låst",
+        "allowWhenHidingPaywalled": true
+      },
+      "relevance": {
+        "level": "high",
+        "score": 88,
+        "matchedBy": [
+          "Originalkälla",
+          "Lokal originalkälla"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "nt",
+      "archiveRefs": [
+        {
+          "provider": "KB/Svenska tidningar",
+          "publication": "Norrköpings Tidningar",
+          "date": "2026-12-14",
+          "status": "expected",
+          "note": "Metadata sparad för framtida sökning i KB/Svenska tidningar."
+        }
+      ]
+    },
+    {
+      "id": "ifk-taylor-townsend-blir-ny-manager-det-ar-mitt-dromjobb",
+      "title": "Taylor Townsend blir ny manager – “Det är mitt drömjobb!”",
+      "summary": "Taylor Townsend blir ny manager – “Det är mitt drömjobb!”",
+      "source": "IFK Norrköping",
+      "sourceUrl": "https://ifknorrkoping.se/nyheter/",
+      "articleUrl": "https://ifknorrkoping.se/taylor-townsend-blir-ny-manager-det-ar-mitt-dromjobb/",
+      "publishedAt": "2026-12-14T14:00:02.000Z",
+      "category": "Officiellt",
+      "tags": [
+        "Officiellt"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "Officiellt"
+      ],
+      "access": {
+        "type": "free",
+        "label": "Fri läsning"
+      },
+      "relevance": {
+        "level": "high",
+        "score": 100,
+        "matchedBy": [
+          "Originalkälla",
+          "Officiell klubbkälla"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "ifk"
+    },
     {
       "id": "nt-langre-ifran-a-laget-efter-debuten-manga-hjarnspoken-r1wnmoxl",
       "title": "Längre ifrån A-laget efter debuten: \"Många hjärnspöken\"",
