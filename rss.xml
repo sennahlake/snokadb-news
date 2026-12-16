@@ -5,7 +5,23 @@
     <link>https://snokadb.se/nyheter</link>
     <description>Samlat nyhetsflöde för IFK Norrköping (metadata/länkar, inte fulltext).</description>
     <language>sv-se</language>
-    <lastBuildDate>Tue, 15 Dec 2026 04:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:17:13 GMT</lastBuildDate>
+    <item>
+      <title>Ryska VM-medaljörerna fick motta medalj av Putin</title>
+      <link>https://www.svt.se/sport/simning/ryska-vm-medaljorerna-fick-motta-medalj-av-putin</link>
+      <guid isPermaLink="false">svt-simning-ryska-vm-medaljorerna-fick-motta-medalj-av-putin</guid>
+      <pubDate>Tue, 15 Dec 2026 21:17:13 GMT</pubDate>
+      <description>Ryssland tog 16 medaljer i sim-VM i Peking för två veckor sedan. Nu har simmarna prisats av Vladimir Putin. – När vägen till mästerskapet äntligen öppnades var ni verkligen förberedda, hundra procent redo, säger den ryska presidenten.</description>
+      <category>SVT</category>
+    </item>
+    <item>
+      <title>IFK:s massiva kritik: &quot;De är fullkomligt bedrövliga&quot;</title>
+      <link>https://www.nt.se/sport/fotboll/artikel/ifks-massiva-kritik-de-ar-fullkomligt-bedrovliga/r23nq93l</link>
+      <guid isPermaLink="false">nt-ifks-massiva-kritik-de-ar-fullkomligt-bedrovliga-r23nq93l</guid>
+      <pubDate>Tue, 15 Dec 2026 14:29:00 GMT</pubDate>
+      <description>Hur ska damallsvenskan hitta en väg framåt? Martin Gyllix dundrar mot ligaorganisationen. – Någonstans i allt det här börjar jag och vi ifrågasätta EFD:s existensberättigande, säger IFK:s ordförande.</description>
+      <category>Norrköpings Tidningar</category>
+    </item>
     <item>
       <title>Martin Gyllix och André Skagervik</title>
       <link>https://pod.space/studiopeking/martin-gyllix-och-andre-skagervik</link>
@@ -789,22 +805,6 @@
       <pubDate>Sat, 07 Nov 2026 22:43:58 GMT</pubDate>
       <description>Segerjublet ville aldrig ta slut – från Värnamo till Norrköping</description>
       <category>IFK Norrköping</category>
-    </item>
-    <item>
-      <title>Så presterade IFK-spelarna i sista matchen – mittfältaren bäst</title>
-      <link>https://www.nt.se/sport/fotboll/artikel/sa-presterade-ifk-spelarna-i-sista-matchen-mittfaltaren-bast/r23gq27l</link>
-      <guid isPermaLink="false">nt-sa-presterade-ifk-spelarna-i-sista-matchen-mittfaltaren-bast-r23gq27l</guid>
-      <pubDate>Sat, 07 Nov 2026 17:56:00 GMT</pubDate>
-      <description>IFK avslutade säsongen med en 2–0-seger mot Värnamo. Så bedömer vi spelarnas insatser.</description>
-      <category>Norrköpings Tidningar</category>
-    </item>
-    <item>
-      <title>Hyllar IFK-fansen: &quot;De är fantastiska varje gång&quot;</title>
-      <link>https://www.nt.se/sport/fotboll/artikel/hyllar-ifk-fansen-de-ar-fantastiska-varje-gang/lzdwyqpr</link>
-      <guid isPermaLink="false">nt-hyllar-ifk-fansen-de-ar-fantastiska-varje-gang-lzdwyqpr</guid>
-      <pubDate>Sat, 07 Nov 2026 17:42:00 GMT</pubDate>
-      <description>Ryan Nelson lyssnade på fansens ramsor och Eldar Abdulic njöt. Fler i IFK-truppen hyllar bortaföljet. – Jag blir inte chockad längre för man vet att supportrarna är så fina, säger Axel Brönner.</description>
-      <category>Norrköpings Tidningar</category>
     </item>
   </channel>
 </rss>

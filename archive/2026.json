@@ -1,7 +1,86 @@
 {
   "year": 2026,
-  "itemCount": 897,
+  "itemCount": 899,
   "items": [
+    {
+      "id": "svt-simning-ryska-vm-medaljorerna-fick-motta-medalj-av-putin",
+      "title": "Ryska VM-medaljörerna fick motta medalj av Putin",
+      "summary": "Ryssland tog 16 medaljer i sim-VM i Peking för två veckor sedan. Nu har simmarna prisats av Vladimir Putin. – När vägen till mästerskapet äntligen öppnades var ni verkligen förberedda, hundra procent redo, säger den ryska presidenten.",
+      "source": "SVT",
+      "sourceUrl": "https://www.svt.se/sport/fotboll",
+      "articleUrl": "https://www.svt.se/sport/simning/ryska-vm-medaljorerna-fick-motta-medalj-av-putin",
+      "publishedAt": "2026-12-15T21:17:13.000Z",
+      "category": "Nyhet",
+      "tags": [
+        "Extern originalkälla",
+        "Public service"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "SVT"
+      ],
+      "access": {
+        "type": "free",
+        "label": "Fri läsning"
+      },
+      "relevance": {
+        "level": "medium",
+        "score": 78,
+        "matchedBy": [
+          "Originalkälla",
+          "IFK i ingress"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "svt"
+    },
+    {
+      "id": "nt-ifks-massiva-kritik-de-ar-fullkomligt-bedrovliga-r23nq93l",
+      "title": "IFK:s massiva kritik: \"De är fullkomligt bedrövliga\"",
+      "summary": "Hur ska damallsvenskan hitta en väg framåt? Martin Gyllix dundrar mot ligaorganisationen. – Någonstans i allt det här börjar jag och vi ifrågasätta EFD:s existensberättigande, säger IFK:s ordförande.",
+      "source": "Norrköpings Tidningar",
+      "sourceUrl": "https://www.nt.se/sport/fotboll",
+      "articleUrl": "https://www.nt.se/sport/fotboll/artikel/ifks-massiva-kritik-de-ar-fullkomligt-bedrovliga/r23nq93l",
+      "publishedAt": "2026-12-15T14:29:00.000Z",
+      "category": "Lokal",
+      "tags": [
+        "Extern originalkälla",
+        "Lokal",
+        "Dam"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "NT"
+      ],
+      "access": {
+        "type": "paywalled",
+        "label": "Låst",
+        "allowWhenHidingPaywalled": true
+      },
+      "relevance": {
+        "level": "high",
+        "score": 88,
+        "matchedBy": [
+          "Originalkälla",
+          "Lokal originalkälla"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "nt",
+      "archiveRefs": [
+        {
+          "provider": "KB/Svenska tidningar",
+          "publication": "Norrköpings Tidningar",
+          "date": "2026-12-15",
+          "status": "expected",
+          "note": "Metadata sparad för framtida sökning i KB/Svenska tidningar."
+        }
+      ]
+    },
     {
       "id": "studio-peking-martin-gyllix-och-andre-skagervik",
       "title": "Martin Gyllix och André Skagervik",
