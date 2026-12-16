@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T12:19:33.854Z",
-  "itemCount": 4819,
+  "generatedAt": "2026-12-16T21:41:09.345Z",
+  "itemCount": 4825,
   "sourceSummary": [
     {
       "source": "IFK Norrköping",
@@ -10,7 +10,7 @@
     },
     {
       "source": "Norrköpings Tidningar",
-      "count": 0,
+      "count": 3,
       "ok": true
     },
     {
@@ -47,7 +47,7 @@
     },
     {
       "source": "Genom Ljuva Livet",
-      "count": 205,
+      "count": 206,
       "ok": true
     },
     {
@@ -67,6 +67,282 @@
     }
   ],
   "items": [
+    {
+      "id": "nt-ifk-pa-vag-att-flytta-upp-tonaring-lw6z9xvj",
+      "title": "IFK på väg att flytta upp tonåring",
+      "summary": "Jakob Simsek är bara 16 år och rankas högt i IFK. Nu belönas mittbacken med en formell uppflyttning till den allsvenska truppen, enligt Fotbolltransfers.",
+      "source": "Norrköpings Tidningar",
+      "sourceUrl": "https://www.nt.se/sport/fotboll",
+      "articleUrl": "https://www.nt.se/sport/fotboll/artikel/ifk-pa-vag-att-flytta-upp-tonaring/lw6z9xvj",
+      "publishedAt": "2026-12-16T21:06:00.000Z",
+      "category": "Lokal",
+      "tags": [
+        "Extern originalkälla",
+        "Lokal",
+        "Herr"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "NT"
+      ],
+      "access": {
+        "type": "paywalled",
+        "label": "Låst",
+        "allowWhenHidingPaywalled": true
+      },
+      "relevance": {
+        "level": "high",
+        "score": 92,
+        "matchedBy": [
+          "Originalkälla",
+          "Lokal originalkälla",
+          "Kopplad spelare"
+        ]
+      },
+      "players": [
+        {
+          "name": "Jakob Simsek",
+          "slug": "jakob-simsek",
+          "side": "Herr",
+          "relation": "current",
+          "currentSeason": 2026,
+          "seasons": [
+            2026
+          ]
+        }
+      ],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "nt",
+      "archiveRefs": [
+        {
+          "provider": "KB/Svenska tidningar",
+          "publication": "Norrköpings Tidningar",
+          "date": "2026-12-16",
+          "status": "expected",
+          "note": "Metadata sparad för framtida sökning i KB/Svenska tidningar."
+        }
+      ]
+    },
+    {
+      "id": "ifk-valkommen-till-ifk-norrkoping-hakon-butli-hammer",
+      "title": "Välkommen till IFK Norrköping, Håkon Butli Hammer",
+      "summary": "Välkommen till IFK Norrköping, Håkon Butli Hammer",
+      "source": "IFK Norrköping",
+      "sourceUrl": "https://ifknorrkoping.se/nyheter/",
+      "articleUrl": "https://ifknorrkoping.se/valkommen-till-ifk-norrkoping-hakon-butli-hammer/",
+      "publishedAt": "2026-12-16T20:00:17.000Z",
+      "category": "Officiellt",
+      "tags": [
+        "Officiellt"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "Officiellt"
+      ],
+      "access": {
+        "type": "free",
+        "label": "Fri läsning"
+      },
+      "relevance": {
+        "level": "high",
+        "score": 100,
+        "matchedBy": [
+          "Originalkälla",
+          "Officiell klubbkälla",
+          "IFK i rubrik"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "ifk"
+    },
+    {
+      "id": "nt-ifk-varvar-mittfaltare-fran-norge-jdqn4p1r",
+      "title": "IFK värvar mittfältare från Norge",
+      "summary": "Det är ingen hemlighet att IFK:s sportsliga ledning har scoutat Ålesunds matcher. Nu ansluter Håkon Hammer till den allsvenska nykomlingen. – Jag känner mig som ett litet barn före julafton, säger mittfältaren i ett pressmeddelande.",
+      "source": "Norrköpings Tidningar",
+      "sourceUrl": "https://www.nt.se/sport/fotboll",
+      "articleUrl": "https://www.nt.se/sport/fotboll/artikel/ifk-varvar-mittfaltare-fran-norge/jdqn4p1r",
+      "publishedAt": "2026-12-16T19:29:00.000Z",
+      "category": "Lokal",
+      "tags": [
+        "Extern originalkälla",
+        "Lokal"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "NT"
+      ],
+      "access": {
+        "type": "paywalled",
+        "label": "Låst",
+        "allowWhenHidingPaywalled": true
+      },
+      "relevance": {
+        "level": "high",
+        "score": 88,
+        "matchedBy": [
+          "Originalkälla",
+          "Lokal originalkälla"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "nt",
+      "archiveRefs": [
+        {
+          "provider": "KB/Svenska tidningar",
+          "publication": "Norrköpings Tidningar",
+          "date": "2026-12-16",
+          "status": "expected",
+          "note": "Metadata sparad för framtida sökning i KB/Svenska tidningar."
+        }
+      ]
+    },
+    {
+      "id": "nt-ifk-bekraftar-skadedrabbad-forward-lamnar-rgoyeymj",
+      "title": "IFK bekräftar: Skadedrabbad forward lämnar",
+      "summary": "Nu går IFK ut med en väntad nyhet. Kaitlyn MacBean får se sig om efter en ny klubbadress.",
+      "source": "Norrköpings Tidningar",
+      "sourceUrl": "https://www.nt.se/sport/fotboll",
+      "articleUrl": "https://www.nt.se/sport/fotboll/artikel/ifk-bekraftar-skadedrabbad-forward-lamnar/rgoyeymj",
+      "publishedAt": "2026-12-16T17:31:00.000Z",
+      "category": "Lokal",
+      "tags": [
+        "Extern originalkälla",
+        "Lokal",
+        "Dam"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "NT"
+      ],
+      "access": {
+        "type": "paywalled",
+        "label": "Låst",
+        "allowWhenHidingPaywalled": true
+      },
+      "relevance": {
+        "level": "high",
+        "score": 92,
+        "matchedBy": [
+          "Originalkälla",
+          "Lokal originalkälla",
+          "Kopplad spelare"
+        ]
+      },
+      "players": [
+        {
+          "name": "Kaitlyn Macbean",
+          "slug": "kaitlyn-macbean",
+          "side": "Dam",
+          "relation": "current",
+          "currentSeason": 2026,
+          "seasons": [
+            2026
+          ]
+        }
+      ],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "nt",
+      "archiveRefs": [
+        {
+          "provider": "KB/Svenska tidningar",
+          "publication": "Norrköpings Tidningar",
+          "date": "2026-12-16",
+          "status": "expected",
+          "note": "Metadata sparad för framtida sökning i KB/Svenska tidningar."
+        }
+      ]
+    },
+    {
+      "id": "ifk-kaitlyn-macbean-lamnar-ifk-norrkoping",
+      "title": "Kaitlyn MacBean lämnar IFK Norrköping",
+      "summary": "Kaitlyn MacBean lämnar IFK Norrköping",
+      "source": "IFK Norrköping",
+      "sourceUrl": "https://ifknorrkoping.se/nyheter/",
+      "articleUrl": "https://ifknorrkoping.se/kaitlyn-macbean-lamnar-ifk-norrkoping/",
+      "publishedAt": "2026-12-16T17:08:28.000Z",
+      "category": "Officiellt",
+      "tags": [
+        "Officiellt",
+        "Dam"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "Officiellt"
+      ],
+      "access": {
+        "type": "free",
+        "label": "Fri läsning"
+      },
+      "relevance": {
+        "level": "high",
+        "score": 100,
+        "matchedBy": [
+          "Originalkälla",
+          "Officiell klubbkälla",
+          "IFK i rubrik",
+          "Kopplad spelare"
+        ]
+      },
+      "players": [
+        {
+          "name": "Kaitlyn Macbean",
+          "slug": "kaitlyn-macbean",
+          "side": "Dam",
+          "relation": "current",
+          "currentSeason": 2026,
+          "seasons": [
+            2026
+          ]
+        }
+      ],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "ifk"
+    },
+    {
+      "id": "genom-ljuva-livet-205-vilket-ar",
+      "title": "205. Vilket år!",
+      "summary": "Vi pratar om vilket gött år vi haft! Och sen tjatar vi om kontraktslängder, truppstrategi och annat sånt gött innan vi går igenom lite silly season och stora nyheter kring IFK!",
+      "source": "Genom Ljuva Livet",
+      "sourceUrl": "https://poddtoppen.se/podcast/1728458754/genom-ljuva-livet",
+      "articleUrl": "https://pod.space/genomljuvalivet/205-vilket-ar",
+      "publishedAt": "2026-12-16T15:38:30.000Z",
+      "category": "Podd",
+      "tags": [
+        "Extern originalkälla",
+        "Podd",
+        "Supporter"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "Genom Ljuva Livet",
+        "Podd",
+        "Supporter"
+      ],
+      "access": {
+        "type": "free",
+        "label": "Fri lyssning"
+      },
+      "relevance": {
+        "level": "high",
+        "score": 90,
+        "matchedBy": [
+          "Originalkälla",
+          "IFK-podd"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "genom-ljuva-livet"
+    },
     {
       "id": "ifk-gemensamt-initiativ-kring-transparens",
       "title": "Gemensamt initiativ kring transparens",
