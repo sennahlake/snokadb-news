@@ -5,7 +5,23 @@
     <link>https://snokadb.se/nyheter</link>
     <description>Samlat nyhetsflöde för IFK Norrköping (metadata/länkar, inte fulltext).</description>
     <language>sv-se</language>
-    <lastBuildDate>Tue, 15 Dec 2026 21:17:13 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 11:00:41 GMT</lastBuildDate>
+    <item>
+      <title>Gemensamt initiativ kring transparens</title>
+      <link>https://ifknorrkoping.se/gemensamt-initiativ-kring-transparens/</link>
+      <guid isPermaLink="false">ifk-gemensamt-initiativ-kring-transparens</guid>
+      <pubDate>Wed, 16 Dec 2026 11:00:41 GMT</pubDate>
+      <description>Gemensamt initiativ kring transparens</description>
+      <category>IFK Norrköping</category>
+    </item>
+    <item>
+      <title>De fysiska årskorten är försenade</title>
+      <link>https://ifknorrkoping.se/de-fysiska-arskort-ar-forsenade/</link>
+      <guid isPermaLink="false">ifk-de-fysiska-arskort-ar-forsenade</guid>
+      <pubDate>Wed, 16 Dec 2026 07:41:59 GMT</pubDate>
+      <description>De fysiska årskorten är försenade</description>
+      <category>IFK Norrköping</category>
+    </item>
     <item>
       <title>Ryska VM-medaljörerna fick motta medalj av Putin</title>
       <link>https://www.svt.se/sport/simning/ryska-vm-medaljorerna-fick-motta-medalj-av-putin</link>
@@ -788,22 +804,6 @@
       <guid isPermaLink="false">ifk-emma-engstrom-infor-vaxjo-man-maste-gilla-laget</guid>
       <pubDate>Sun, 08 Nov 2026 09:28:24 GMT</pubDate>
       <description>Emma Engström inför Växjö: “Man måste gilla läget”</description>
-      <category>IFK Norrköping</category>
-    </item>
-    <item>
-      <title>Nyman skytteligavinnare: &quot;Längesen jag hade så kul&quot;</title>
-      <link>https://www.nt.se/sport/fotboll/artikel/nyman-skytteligavinnare-langesen-jag-hade-sa-kul/jn3wze4r</link>
-      <guid isPermaLink="false">nt-nyman-skytteligavinnare-langesen-jag-hade-sa-kul-jn3wze4r</guid>
-      <pubDate>Sun, 08 Nov 2026 06:00:00 GMT</pubDate>
-      <description>Lagkamraterna gläds med IFK-ikonen. Christoffer Nyman blev delad skytteligavinnare. – Jag har känt hopp, glädje och att det varit otroligt roligt med resan vi gjort, säger han.</description>
-      <category>Norrköpings Tidningar</category>
-    </item>
-    <item>
-      <title>Segerjublet ville aldrig ta slut – från Värnamo till Norrköping</title>
-      <link>https://ifknorrkoping.se/segerjublet-ville-aldrig-ta-slut-fran-varnamo-till-norrkoping/</link>
-      <guid isPermaLink="false">ifk-segerjublet-ville-aldrig-ta-slut-fran-varnamo-till-norrkoping</guid>
-      <pubDate>Sat, 07 Nov 2026 22:43:58 GMT</pubDate>
-      <description>Segerjublet ville aldrig ta slut – från Värnamo till Norrköping</description>
       <category>IFK Norrköping</category>
     </item>
   </channel>

@@ -1,7 +1,73 @@
 {
   "year": 2026,
-  "itemCount": 899,
+  "itemCount": 901,
   "items": [
+    {
+      "id": "ifk-gemensamt-initiativ-kring-transparens",
+      "title": "Gemensamt initiativ kring transparens",
+      "summary": "Gemensamt initiativ kring transparens",
+      "source": "IFK Norrköping",
+      "sourceUrl": "https://ifknorrkoping.se/nyheter/",
+      "articleUrl": "https://ifknorrkoping.se/gemensamt-initiativ-kring-transparens/",
+      "publishedAt": "2026-12-16T11:00:41.000Z",
+      "category": "Officiellt",
+      "tags": [
+        "Officiellt"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "Officiellt"
+      ],
+      "access": {
+        "type": "free",
+        "label": "Fri läsning"
+      },
+      "relevance": {
+        "level": "high",
+        "score": 100,
+        "matchedBy": [
+          "Originalkälla",
+          "Officiell klubbkälla"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "ifk"
+    },
+    {
+      "id": "ifk-de-fysiska-arskort-ar-forsenade",
+      "title": "De fysiska årskorten är försenade",
+      "summary": "De fysiska årskorten är försenade",
+      "source": "IFK Norrköping",
+      "sourceUrl": "https://ifknorrkoping.se/nyheter/",
+      "articleUrl": "https://ifknorrkoping.se/de-fysiska-arskort-ar-forsenade/",
+      "publishedAt": "2026-12-16T07:41:59.000Z",
+      "category": "Officiellt",
+      "tags": [
+        "Officiellt"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "Officiellt"
+      ],
+      "access": {
+        "type": "free",
+        "label": "Fri läsning"
+      },
+      "relevance": {
+        "level": "high",
+        "score": 100,
+        "matchedBy": [
+          "Originalkälla",
+          "Officiell klubbkälla"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "ifk"
+    },
     {
       "id": "svt-simning-ryska-vm-medaljorerna-fick-motta-medalj-av-putin",
       "title": "Ryska VM-medaljörerna fick motta medalj av Putin",
