@@ -1,7 +1,51 @@
 {
   "year": 2026,
-  "itemCount": 907,
+  "itemCount": 908,
   "items": [
+    {
+      "id": "nt-ifk-loftet-lovordar-townsend-omtyckt-av-alla-lzd1yy1r",
+      "title": "IFK-löftet lovordar Townsend: \"Omtyckt av alla\"",
+      "summary": "Hon såg en annons, sökte sig till IFK och har blivit en spelande supporter. Med en stöttepelare vid sin sida ska Nova Axelsson försöka slå igenom i sin favoritklubb. – Det började bubbla i kroppen, säger 17-åringen.",
+      "source": "Norrköpings Tidningar",
+      "sourceUrl": "https://www.nt.se/sport/fotboll",
+      "articleUrl": "https://www.nt.se/sport/fotboll/artikel/ifk-loftet-lovordar-townsend-omtyckt-av-alla/lzd1yy1r",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "category": "Lokal",
+      "tags": [
+        "Extern originalkälla",
+        "Lokal"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "NT"
+      ],
+      "access": {
+        "type": "paywalled",
+        "label": "Låst",
+        "allowWhenHidingPaywalled": true
+      },
+      "relevance": {
+        "level": "high",
+        "score": 88,
+        "matchedBy": [
+          "Originalkälla",
+          "Lokal originalkälla"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "nt",
+      "archiveRefs": [
+        {
+          "provider": "KB/Svenska tidningar",
+          "publication": "Norrköpings Tidningar",
+          "date": "2026-12-17",
+          "status": "expected",
+          "note": "Metadata sparad för framtida sökning i KB/Svenska tidningar."
+        }
+      ]
+    },
     {
       "id": "nt-ifk-pa-vag-att-flytta-upp-tonaring-lw6z9xvj",
       "title": "IFK på väg att flytta upp tonåring",

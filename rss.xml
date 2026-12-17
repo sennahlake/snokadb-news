@@ -5,7 +5,15 @@
     <link>https://snokadb.se/nyheter</link>
     <description>Samlat nyhetsflöde för IFK Norrköping (metadata/länkar, inte fulltext).</description>
     <language>sv-se</language>
-    <lastBuildDate>Wed, 16 Dec 2026 21:06:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <item>
+      <title>IFK-löftet lovordar Townsend: &quot;Omtyckt av alla&quot;</title>
+      <link>https://www.nt.se/sport/fotboll/artikel/ifk-loftet-lovordar-townsend-omtyckt-av-alla/lzd1yy1r</link>
+      <guid isPermaLink="false">nt-ifk-loftet-lovordar-townsend-omtyckt-av-alla-lzd1yy1r</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
+      <description>Hon såg en annons, sökte sig till IFK och har blivit en spelande supporter. Med en stöttepelare vid sin sida ska Nova Axelsson försöka slå igenom i sin favoritklubb. – Det började bubbla i kroppen, säger 17-åringen.</description>
+      <category>Norrköpings Tidningar</category>
+    </item>
     <item>
       <title>IFK på väg att flytta upp tonåring</title>
       <link>https://www.nt.se/sport/fotboll/artikel/ifk-pa-vag-att-flytta-upp-tonaring/lw6z9xvj</link>
@@ -797,14 +805,6 @@
       <pubDate>Sun, 08 Nov 2026 19:00:40 GMT</pubDate>
       <description>Segermål i slutminuterna: “Det var en obeskrivlig känsla”</description>
       <category>IFK Norrköping</category>
-    </item>
-    <item>
-      <title>Kristells fulknep mot Växjö: ”Behöver göra det som krävs”</title>
-      <link>https://www.nt.se/sport/fotboll/artikel/kristells-fulknep-storde-vaxjo-i-norrkopings-seger/rex2q45l</link>
-      <guid isPermaLink="false">nt-kristells-fulknep-storde-vaxjo-i-norrkopings-seger-rex2q45l</guid>
-      <pubDate>Sun, 08 Nov 2026 19:00:00 GMT</pubDate>
-      <description>Hon tjuvlyssnade på motståndarna, hamnade i hetluften och gjorde allt för att störa Växjö. Matilda Kristell tycker själv hon blivit bättre under matcherna som har betytt något. – Det kanske inte är jättesnyggt, men vi behöver göra det som krävs för att vinna, säger hon efter 0–1-segern mot Växjö.</description>
-      <category>Norrköpings Tidningar</category>
     </item>
   </channel>
 </rss>
