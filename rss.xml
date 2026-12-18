@@ -5,7 +5,31 @@
     <link>https://snokadb.se/nyheter</link>
     <description>Samlat nyhetsflöde för IFK Norrköping (metadata/länkar, inte fulltext).</description>
     <language>sv-se</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:02:57 GMT</lastBuildDate>
+    <item>
+      <title>Spelschemat i Svenska Cupen är spikat</title>
+      <link>https://ifknorrkoping.se/spelordningen-i-svenska-cupen-ar-faststalld/</link>
+      <guid isPermaLink="false">ifk-spelordningen-i-svenska-cupen-ar-faststalld</guid>
+      <pubDate>Fri, 18 Dec 2026 12:02:57 GMT</pubDate>
+      <description>Spelschemat i Svenska Cupen är spikat</description>
+      <category>IFK Norrköping</category>
+    </item>
+    <item>
+      <title>Efter tunga hösten – nu lämnar han IFK</title>
+      <link>https://www.nt.se/sport/fotboll/artikel/sigurgeirsson-klar-for-fc-aarau-i-schweiz/lyxdmq7r</link>
+      <guid isPermaLink="false">nt-sigurgeirsson-klar-for-fc-aarau-i-schweiz-lyxdmq7r</guid>
+      <pubDate>Fri, 18 Dec 2026 09:23:00 GMT</pubDate>
+      <description>IFK:s ytter Isak Andri Sigurgeirsson lämnar klubben. Ny klubbadress blir FC Aarau i Schweiz.</description>
+      <category>Norrköpings Tidningar</category>
+    </item>
+    <item>
+      <title>Sigurgeirsson lämnar IFK Norrköping</title>
+      <link>https://ifknorrkoping.se/sigurgeirsson-lamnar-ifk-norrkoping/</link>
+      <guid isPermaLink="false">ifk-sigurgeirsson-lamnar-ifk-norrkoping</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:38 GMT</pubDate>
+      <description>Sigurgeirsson lämnar IFK Norrköping</description>
+      <category>IFK Norrköping</category>
+    </item>
     <item>
       <title>IFK-löftet lovordar Townsend: &quot;Omtyckt av alla&quot;</title>
       <link>https://www.nt.se/sport/fotboll/artikel/ifk-loftet-lovordar-townsend-omtyckt-av-alla/lzd1yy1r</link>
@@ -780,30 +804,6 @@
       <guid isPermaLink="false">ifk-nova-axelsson-tar-klivet-upp-till-damlaget</guid>
       <pubDate>Mon, 09 Nov 2026 16:00:12 GMT</pubDate>
       <description>Nova Axelsson tar klivet upp till damlaget</description>
-      <category>IFK Norrköping</category>
-    </item>
-    <item>
-      <title>Idag släpps årskorten!</title>
-      <link>https://ifknorrkoping.se/idag-slapps-arskorten/</link>
-      <guid isPermaLink="false">ifk-idag-slapps-arskorten</guid>
-      <pubDate>Mon, 09 Nov 2026 09:21:49 GMT</pubDate>
-      <description>Idag släpps årskorten!</description>
-      <category>IFK Norrköping</category>
-    </item>
-    <item>
-      <title>Kamraternas träningsvecka</title>
-      <link>https://ifknorrkoping.se/kamraternas-traningsvecka-51/</link>
-      <guid isPermaLink="false">ifk-kamraternas-traningsvecka-51</guid>
-      <pubDate>Mon, 09 Nov 2026 07:59:00 GMT</pubDate>
-      <description>Kamraternas träningsvecka</description>
-      <category>IFK Norrköping</category>
-    </item>
-    <item>
-      <title>Segermål i slutminuterna: “Det var en obeskrivlig känsla”</title>
-      <link>https://ifknorrkoping.se/segermal-i-slutminuterna-det-var-en-obeskrivlig-kansla/</link>
-      <guid isPermaLink="false">ifk-segermal-i-slutminuterna-det-var-en-obeskrivlig-kansla</guid>
-      <pubDate>Sun, 08 Nov 2026 19:00:40 GMT</pubDate>
-      <description>Segermål i slutminuterna: “Det var en obeskrivlig känsla”</description>
       <category>IFK Norrköping</category>
     </item>
   </channel>

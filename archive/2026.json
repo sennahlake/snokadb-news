@@ -1,7 +1,131 @@
 {
   "year": 2026,
-  "itemCount": 908,
+  "itemCount": 911,
   "items": [
+    {
+      "id": "ifk-spelordningen-i-svenska-cupen-ar-faststalld",
+      "title": "Spelschemat i Svenska Cupen är spikat",
+      "summary": "Spelschemat i Svenska Cupen är spikat",
+      "source": "IFK Norrköping",
+      "sourceUrl": "https://ifknorrkoping.se/nyheter/",
+      "articleUrl": "https://ifknorrkoping.se/spelordningen-i-svenska-cupen-ar-faststalld/",
+      "publishedAt": "2026-12-18T12:02:57.000Z",
+      "category": "Officiellt",
+      "tags": [
+        "Officiellt"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "Officiellt"
+      ],
+      "access": {
+        "type": "free",
+        "label": "Fri läsning"
+      },
+      "relevance": {
+        "level": "high",
+        "score": 100,
+        "matchedBy": [
+          "Originalkälla",
+          "Officiell klubbkälla"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "ifk"
+    },
+    {
+      "id": "nt-sigurgeirsson-klar-for-fc-aarau-i-schweiz-lyxdmq7r",
+      "title": "Efter tunga hösten – nu lämnar han IFK",
+      "summary": "IFK:s ytter Isak Andri Sigurgeirsson lämnar klubben. Ny klubbadress blir FC Aarau i Schweiz.",
+      "source": "Norrköpings Tidningar",
+      "sourceUrl": "https://www.nt.se/sport/fotboll",
+      "articleUrl": "https://www.nt.se/sport/fotboll/artikel/sigurgeirsson-klar-for-fc-aarau-i-schweiz/lyxdmq7r",
+      "publishedAt": "2026-12-18T09:23:00.000Z",
+      "category": "Lokal",
+      "tags": [
+        "Extern originalkälla",
+        "Lokal",
+        "Herr"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "NT"
+      ],
+      "access": {
+        "type": "paywalled",
+        "label": "Låst",
+        "allowWhenHidingPaywalled": true
+      },
+      "relevance": {
+        "level": "high",
+        "score": 92,
+        "matchedBy": [
+          "Originalkälla",
+          "Lokal originalkälla",
+          "Kopplad spelare"
+        ]
+      },
+      "players": [
+        {
+          "name": "Isak Andri Sigurgeirsson",
+          "slug": "isak-andri-sigurgeirsson",
+          "side": "Herr",
+          "relation": "current",
+          "currentSeason": 2026,
+          "seasons": [
+            2026
+          ]
+        }
+      ],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "nt",
+      "archiveRefs": [
+        {
+          "provider": "KB/Svenska tidningar",
+          "publication": "Norrköpings Tidningar",
+          "date": "2026-12-18",
+          "status": "expected",
+          "note": "Metadata sparad för framtida sökning i KB/Svenska tidningar."
+        }
+      ]
+    },
+    {
+      "id": "ifk-sigurgeirsson-lamnar-ifk-norrkoping",
+      "title": "Sigurgeirsson lämnar IFK Norrköping",
+      "summary": "Sigurgeirsson lämnar IFK Norrköping",
+      "source": "IFK Norrköping",
+      "sourceUrl": "https://ifknorrkoping.se/nyheter/",
+      "articleUrl": "https://ifknorrkoping.se/sigurgeirsson-lamnar-ifk-norrkoping/",
+      "publishedAt": "2026-12-18T09:00:38.000Z",
+      "category": "Officiellt",
+      "tags": [
+        "Officiellt"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "Officiellt"
+      ],
+      "access": {
+        "type": "free",
+        "label": "Fri läsning"
+      },
+      "relevance": {
+        "level": "high",
+        "score": 100,
+        "matchedBy": [
+          "Originalkälla",
+          "Officiell klubbkälla",
+          "IFK i rubrik"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "ifk"
+    },
     {
       "id": "nt-ifk-loftet-lovordar-townsend-omtyckt-av-alla-lzd1yy1r",
       "title": "IFK-löftet lovordar Townsend: \"Omtyckt av alla\"",
