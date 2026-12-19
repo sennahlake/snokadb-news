@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T13:47:51.925Z",
-  "itemCount": 4829,
+  "generatedAt": "2026-12-19T14:04:21.430Z",
+  "itemCount": 4831,
   "sourceSummary": [
     {
       "source": "IFK Norrköping",
@@ -68,6 +68,85 @@
     }
   ],
   "items": [
+    {
+      "id": "nt-rob-clark-lamnar-ifk-norrkopings-damlag-r4952yoj",
+      "title": "Tränaren lämnar IFK:s damlag: \"Kan inte tacka alla nog\"",
+      "summary": "Han var med och höll kvar IFK Norrköping i allsvenskan. Men nu lämnar tränaren Rob Clark, meddelar klubben på lördagen. – Han skapade en ny tro i laget och lade grunden för vändningen, säger klubbdirektören André Skagervik till hemsidan.",
+      "source": "Norrköpings Tidningar",
+      "sourceUrl": "https://www.nt.se/sport/fotboll",
+      "articleUrl": "https://www.nt.se/sport/fotboll/artikel/rob-clark-lamnar-ifk-norrkopings-damlag/r4952yoj",
+      "publishedAt": "2026-12-19T09:46:00.000Z",
+      "category": "Lokal",
+      "tags": [
+        "Extern originalkälla",
+        "Lokal"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "NT"
+      ],
+      "access": {
+        "type": "paywalled",
+        "label": "Låst",
+        "allowWhenHidingPaywalled": true
+      },
+      "relevance": {
+        "level": "high",
+        "score": 88,
+        "matchedBy": [
+          "Originalkälla",
+          "Lokal originalkälla",
+          "IFK i ingress"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "nt",
+      "archiveRefs": [
+        {
+          "provider": "KB/Svenska tidningar",
+          "publication": "Norrköpings Tidningar",
+          "date": "2026-12-19",
+          "status": "expected",
+          "note": "Metadata sparad för framtida sökning i KB/Svenska tidningar."
+        }
+      ]
+    },
+    {
+      "id": "ifk-rob-clark-lamnar-ifk-norrkoping-en-ara-att-fa-vara-en-del-har",
+      "title": "Rob Clark lämnar IFK Norrköping – “En ära att få vara en del här”",
+      "summary": "Rob Clark lämnar IFK Norrköping – “En ära att få vara en del här”",
+      "source": "IFK Norrköping",
+      "sourceUrl": "https://ifknorrkoping.se/nyheter/",
+      "articleUrl": "https://ifknorrkoping.se/rob-clark-lamnar-ifk-norrkoping-en-ara-att-fa-vara-en-del-har/",
+      "publishedAt": "2026-12-19T09:00:20.000Z",
+      "category": "Officiellt",
+      "tags": [
+        "Officiellt"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "Officiellt"
+      ],
+      "access": {
+        "type": "free",
+        "label": "Fri läsning"
+      },
+      "relevance": {
+        "level": "high",
+        "score": 100,
+        "matchedBy": [
+          "Originalkälla",
+          "Officiell klubbkälla",
+          "IFK i rubrik"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "ifk"
+    },
     {
       "id": "ifk-spelordningen-i-svenska-cupen-ar-faststalld",
       "title": "Spelschemat i Svenska Cupen är spikat",

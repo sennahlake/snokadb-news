@@ -5,7 +5,23 @@
     <link>https://snokadb.se/nyheter</link>
     <description>Samlat nyhetsflöde för IFK Norrköping (metadata/länkar, inte fulltext).</description>
     <language>sv-se</language>
-    <lastBuildDate>Fri, 18 Dec 2026 12:02:57 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 09:46:00 GMT</lastBuildDate>
+    <item>
+      <title>Tränaren lämnar IFK:s damlag: &quot;Kan inte tacka alla nog&quot;</title>
+      <link>https://www.nt.se/sport/fotboll/artikel/rob-clark-lamnar-ifk-norrkopings-damlag/r4952yoj</link>
+      <guid isPermaLink="false">nt-rob-clark-lamnar-ifk-norrkopings-damlag-r4952yoj</guid>
+      <pubDate>Sat, 19 Dec 2026 09:46:00 GMT</pubDate>
+      <description>Han var med och höll kvar IFK Norrköping i allsvenskan. Men nu lämnar tränaren Rob Clark, meddelar klubben på lördagen. – Han skapade en ny tro i laget och lade grunden för vändningen, säger klubbdirektören André Skagervik till hemsidan.</description>
+      <category>Norrköpings Tidningar</category>
+    </item>
+    <item>
+      <title>Rob Clark lämnar IFK Norrköping – “En ära att få vara en del här”</title>
+      <link>https://ifknorrkoping.se/rob-clark-lamnar-ifk-norrkoping-en-ara-att-fa-vara-en-del-har/</link>
+      <guid isPermaLink="false">ifk-rob-clark-lamnar-ifk-norrkoping-en-ara-att-fa-vara-en-del-har</guid>
+      <pubDate>Sat, 19 Dec 2026 09:00:20 GMT</pubDate>
+      <description>Rob Clark lämnar IFK Norrköping – “En ära att få vara en del här”</description>
+      <category>IFK Norrköping</category>
+    </item>
     <item>
       <title>Spelschemat i Svenska Cupen är spikat</title>
       <link>https://ifknorrkoping.se/spelordningen-i-svenska-cupen-ar-faststalld/</link>
@@ -789,22 +805,6 @@
       <pubDate>Mon, 09 Nov 2026 19:00:00 GMT</pubDate>
       <description>På plats i Värnamo, Norrköping och Växjö. Firande, kamratskap och lite sömn. Mattias Wettergrens IFK-helg innehöll det mesta. – IFK ger liv, supporterskap och vänner, säger han.</description>
       <category>Norrköpings Tidningar</category>
-    </item>
-    <item>
-      <title>IFK:s besked: Tonåring skriver senioravtal</title>
-      <link>https://www.nt.se/sport/fotboll/artikel/ifks-besked-tonaring-skriver-senioravtal/lqpwo81r</link>
-      <guid isPermaLink="false">nt-ifks-besked-tonaring-skriver-senioravtal-lqpwo81r</guid>
-      <pubDate>Mon, 09 Nov 2026 16:46:00 GMT</pubDate>
-      <description>I år har Nova Axelsson debuterat i damallsvenskan och Svenska cupen. Nu meddelar IFK att 17-åringen har skrivit på ett treårigt A-lagskontrakt.</description>
-      <category>Norrköpings Tidningar</category>
-    </item>
-    <item>
-      <title>Nova Axelsson tar klivet upp till damlaget</title>
-      <link>https://ifknorrkoping.se/nova-axelsson-tar-klivet-upp-till-damlaget/</link>
-      <guid isPermaLink="false">ifk-nova-axelsson-tar-klivet-upp-till-damlaget</guid>
-      <pubDate>Mon, 09 Nov 2026 16:00:12 GMT</pubDate>
-      <description>Nova Axelsson tar klivet upp till damlaget</description>
-      <category>IFK Norrköping</category>
     </item>
   </channel>
 </rss>
