@@ -5,7 +5,31 @@
     <link>https://snokadb.se/nyheter</link>
     <description>Samlat nyhetsflöde för IFK Norrköping (metadata/länkar, inte fulltext).</description>
     <language>sv-se</language>
-    <lastBuildDate>Mon, 21 Dec 2026 12:20:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Gjort en raketresa med IFK – här är hennes plan framåt</title>
+      <link>https://www.nt.se/sport/fotboll/artikel/taylor-townsend-ny-manager-i-ifk-norrkopings-damlag/r495oy8j</link>
+      <guid isPermaLink="false">nt-taylor-townsend-ny-manager-i-ifk-norrkopings-damlag-r495oy8j</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
+      <description>Taylor Townsend hade inte förväntat sig samtalet som skulle förändra hennes karriär. Nu väntar ett nytt kapitel för 32-åringen som ny manager för IFK Norrköpings damlag. – Jag vill vara i ett team som ser misstag som något som utvecklar både spelare och människor och som inte skapar press kring det, säger hon.</description>
+      <category>Norrköpings Tidningar</category>
+    </item>
+    <item>
+      <title>Den allsvenska spelordningen är här!</title>
+      <link>https://ifknorrkoping.se/den-allsvenska-spelordningen-ar-har/</link>
+      <guid isPermaLink="false">ifk-den-allsvenska-spelordningen-ar-har</guid>
+      <pubDate>Tue, 22 Dec 2026 14:00:05 GMT</pubDate>
+      <description>Den allsvenska spelordningen är här!</description>
+      <category>IFK Norrköping</category>
+    </item>
+    <item>
+      <title>Den damallsvenska spelordningen är här!</title>
+      <link>https://ifknorrkoping.se/den-damallsvenska-spelordningen-ar-har/</link>
+      <guid isPermaLink="false">ifk-den-damallsvenska-spelordningen-ar-har</guid>
+      <pubDate>Tue, 22 Dec 2026 11:00:06 GMT</pubDate>
+      <description>Den damallsvenska spelordningen är här!</description>
+      <category>IFK Norrköping</category>
+    </item>
     <item>
       <title>Efter IFK-avskedet – här är Rob Clarks nya klubb</title>
       <link>https://www.nt.se/sport/fotboll/artikel/rob-clark-ny-huvudtranare-for-bps-damlag/r495o18j</link>
@@ -780,30 +804,6 @@
       <guid isPermaLink="false">nt-ifk-norrkoping-kraftsamlar-infor-avgorande-aik-match-r1wk236l</guid>
       <pubDate>Wed, 11 Nov 2026 04:00:00 GMT</pubDate>
       <description>Med nya taktiska ögon och förstärkning i ledarstaben har IFK Norrköping som klubb kraftsamlat – och det har givit resultat. – Man har verkligen känt att klubben har hjälpt till, säger mittfältsankaret Julia Karlernäs.</description>
-      <category>Norrköpings Tidningar</category>
-    </item>
-    <item>
-      <title>Efter succésäsongen – han vinner Spårvagnsligan 2026</title>
-      <link>https://www.nt.se/sport/fotboll/artikel/efter-succesasongen-han-vinner-sparvagnsligan-2026/j82k641j</link>
-      <guid isPermaLink="false">nt-efter-succesasongen-han-vinner-sparvagnsligan-2026-j82k641j</guid>
-      <pubDate>Tue, 10 Nov 2026 19:00:00 GMT</pubDate>
-      <description>Framtiden är oklar men inte det som ligger bakom honom. 2026 hittade Anton Eriksson tillbaka till spelet och självförtroendet – och vann Spårvagnsligan.</description>
-      <category>Norrköpings Tidningar</category>
-    </item>
-    <item>
-      <title>LIVE: Inför avslutningen – följ IFK:s träning</title>
-      <link>https://www.nt.se/sport/fotboll/artikel/live-infor-avslutningen-folj-ifks-traning/rmw4venl</link>
-      <guid isPermaLink="false">nt-live-infor-avslutningen-folj-ifks-traning-rmw4venl</guid>
-      <pubDate>Tue, 10 Nov 2026 07:00:00 GMT</pubDate>
-      <description>På söndag avgörs det om IFK får kvala eller klarar sig kvar. NT liverapporterar från tisdagsträningen.</description>
-      <category>Norrköpings Tidningar</category>
-    </item>
-    <item>
-      <title>Inför avgörandet – så var IFK:s träning</title>
-      <link>https://www.nt.se/sport/fotboll/artikel/sportchefens-hint-fler-spelare-kan-flyttas-upp/rmw4venl</link>
-      <guid isPermaLink="false">nt-sportchefens-hint-fler-spelare-kan-flyttas-upp-rmw4venl</guid>
-      <pubDate>Tue, 10 Nov 2026 07:00:00 GMT</pubDate>
-      <description>Kval eller inte? På söndag får frågan ett svar när IFK möter AIK. NT liverapporterade från tisdagsträningen.</description>
       <category>Norrköpings Tidningar</category>
     </item>
   </channel>

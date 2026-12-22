@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T18:52:52.243Z",
-  "itemCount": 4832,
+  "generatedAt": "2026-12-22T16:41:11.717Z",
+  "itemCount": 4835,
   "sourceSummary": [
     {
       "source": "IFK Norrköping",
@@ -32,8 +32,7 @@
     {
       "source": "SportExpressen",
       "count": 0,
-      "ok": false,
-      "error": "HTTP 404 for https://www.expressen.se/rss/sport"
+      "ok": true
     },
     {
       "source": "TV4",
@@ -68,6 +67,118 @@
     }
   ],
   "items": [
+    {
+      "id": "nt-taylor-townsend-ny-manager-i-ifk-norrkopings-damlag-r495oy8j",
+      "title": "Gjort en raketresa med IFK – här är hennes plan framåt",
+      "summary": "Taylor Townsend hade inte förväntat sig samtalet som skulle förändra hennes karriär. Nu väntar ett nytt kapitel för 32-åringen som ny manager för IFK Norrköpings damlag. – Jag vill vara i ett team som ser misstag som något som utvecklar både spelare och människor och som inte skapar press kring det, säger hon.",
+      "source": "Norrköpings Tidningar",
+      "sourceUrl": "https://www.nt.se/sport/fotboll",
+      "articleUrl": "https://www.nt.se/sport/fotboll/artikel/taylor-townsend-ny-manager-i-ifk-norrkopings-damlag/r495oy8j",
+      "publishedAt": "2026-12-22T15:00:00.000Z",
+      "category": "Lokal",
+      "tags": [
+        "Extern originalkälla",
+        "Lokal",
+        "Dam"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "NT"
+      ],
+      "access": {
+        "type": "paywalled",
+        "label": "Låst",
+        "allowWhenHidingPaywalled": true
+      },
+      "relevance": {
+        "level": "high",
+        "score": 88,
+        "matchedBy": [
+          "Originalkälla",
+          "Lokal originalkälla",
+          "IFK i ingress"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "nt",
+      "archiveRefs": [
+        {
+          "provider": "KB/Svenska tidningar",
+          "publication": "Norrköpings Tidningar",
+          "date": "2026-12-22",
+          "status": "expected",
+          "note": "Metadata sparad för framtida sökning i KB/Svenska tidningar."
+        }
+      ]
+    },
+    {
+      "id": "ifk-den-allsvenska-spelordningen-ar-har",
+      "title": "Den allsvenska spelordningen är här!",
+      "summary": "Den allsvenska spelordningen är här!",
+      "source": "IFK Norrköping",
+      "sourceUrl": "https://ifknorrkoping.se/nyheter/",
+      "articleUrl": "https://ifknorrkoping.se/den-allsvenska-spelordningen-ar-har/",
+      "publishedAt": "2026-12-22T14:00:05.000Z",
+      "category": "Officiellt",
+      "tags": [
+        "Officiellt"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "Officiellt"
+      ],
+      "access": {
+        "type": "free",
+        "label": "Fri läsning"
+      },
+      "relevance": {
+        "level": "high",
+        "score": 100,
+        "matchedBy": [
+          "Originalkälla",
+          "Officiell klubbkälla"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "ifk"
+    },
+    {
+      "id": "ifk-den-damallsvenska-spelordningen-ar-har",
+      "title": "Den damallsvenska spelordningen är här!",
+      "summary": "Den damallsvenska spelordningen är här!",
+      "source": "IFK Norrköping",
+      "sourceUrl": "https://ifknorrkoping.se/nyheter/",
+      "articleUrl": "https://ifknorrkoping.se/den-damallsvenska-spelordningen-ar-har/",
+      "publishedAt": "2026-12-22T11:00:06.000Z",
+      "category": "Officiellt",
+      "tags": [
+        "Officiellt"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "Officiellt"
+      ],
+      "access": {
+        "type": "free",
+        "label": "Fri läsning"
+      },
+      "relevance": {
+        "level": "high",
+        "score": 100,
+        "matchedBy": [
+          "Originalkälla",
+          "Officiell klubbkälla"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "ifk"
+    },
     {
       "id": "nt-rob-clark-ny-huvudtranare-for-bps-damlag-r495o18j",
       "title": "Efter IFK-avskedet – här är Rob Clarks nya klubb",
