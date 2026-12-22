@@ -5,7 +5,15 @@
     <link>https://snokadb.se/nyheter</link>
     <description>Samlat nyhetsflöde för IFK Norrköping (metadata/länkar, inte fulltext).</description>
     <language>sv-se</language>
-    <lastBuildDate>Tue, 22 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 18:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Klart: De möter IFK i premiären på Idrottsparken</title>
+      <link>https://www.nt.se/sport/fotboll/artikel/ifk-norrkoping-moter-klassikerlag-direkt/r0evgx9j</link>
+      <guid isPermaLink="false">nt-ifk-norrkoping-moter-klassikerlag-direkt-r0evgx9j</guid>
+      <pubDate>Tue, 22 Dec 2026 18:00:00 GMT</pubDate>
+      <description>De allsvenska spelordningarna är klara. IFK Norrköping ställs mot Malmö FF direkt – på både dam- och herrsidan.</description>
+      <category>Norrköpings Tidningar</category>
+    </item>
     <item>
       <title>Gjort en raketresa med IFK – här är hennes plan framåt</title>
       <link>https://www.nt.se/sport/fotboll/artikel/taylor-townsend-ny-manager-i-ifk-norrkopings-damlag/r495oy8j</link>
@@ -797,14 +805,6 @@
       <pubDate>Wed, 11 Nov 2026 07:01:43 GMT</pubDate>
       <description>Vi sammanfattar superettansäsongen och pratar bland annat om årets spelare, årets mål och årets match. Dessutom: nya resonemang om Noel Sernelius framtid – och tre av fyra personer i poddstudion tror att IFK:s drömvärvning finns i Norge. Den fjärde riktar blicken mot Cypern. Medverkande: Eric Persson, Rebecca Candevi, Christer Gustafson och Gabriel Ohlsson.</description>
       <category>Studio Peking</category>
-    </item>
-    <item>
-      <title>Spelarna om hjälpen från herrverksamheten: ”Det har höjt oss”</title>
-      <link>https://www.nt.se/sport/fotboll/artikel/ifk-norrkoping-kraftsamlar-infor-avgorande-aik-match/r1wk236l</link>
-      <guid isPermaLink="false">nt-ifk-norrkoping-kraftsamlar-infor-avgorande-aik-match-r1wk236l</guid>
-      <pubDate>Wed, 11 Nov 2026 04:00:00 GMT</pubDate>
-      <description>Med nya taktiska ögon och förstärkning i ledarstaben har IFK Norrköping som klubb kraftsamlat – och det har givit resultat. – Man har verkligen känt att klubben har hjälpt till, säger mittfältsankaret Julia Karlernäs.</description>
-      <category>Norrköpings Tidningar</category>
     </item>
   </channel>
 </rss>

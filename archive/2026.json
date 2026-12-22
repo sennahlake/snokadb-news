@@ -1,7 +1,52 @@
 {
   "year": 2026,
-  "itemCount": 917,
+  "itemCount": 918,
   "items": [
+    {
+      "id": "nt-ifk-norrkoping-moter-klassikerlag-direkt-r0evgx9j",
+      "title": "Klart: De möter IFK i premiären på Idrottsparken",
+      "summary": "De allsvenska spelordningarna är klara. IFK Norrköping ställs mot Malmö FF direkt – på både dam- och herrsidan.",
+      "source": "Norrköpings Tidningar",
+      "sourceUrl": "https://www.nt.se/sport/fotboll",
+      "articleUrl": "https://www.nt.se/sport/fotboll/artikel/ifk-norrkoping-moter-klassikerlag-direkt/r0evgx9j",
+      "publishedAt": "2026-12-22T18:00:00.000Z",
+      "category": "Lokal",
+      "tags": [
+        "Extern originalkälla",
+        "Lokal"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "NT"
+      ],
+      "access": {
+        "type": "paywalled",
+        "label": "Låst",
+        "allowWhenHidingPaywalled": true
+      },
+      "relevance": {
+        "level": "high",
+        "score": 88,
+        "matchedBy": [
+          "Originalkälla",
+          "Lokal originalkälla",
+          "IFK i ingress"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "nt",
+      "archiveRefs": [
+        {
+          "provider": "KB/Svenska tidningar",
+          "publication": "Norrköpings Tidningar",
+          "date": "2026-12-22",
+          "status": "expected",
+          "note": "Metadata sparad för framtida sökning i KB/Svenska tidningar."
+        }
+      ]
+    },
     {
       "id": "nt-taylor-townsend-ny-manager-i-ifk-norrkopings-damlag-r495oy8j",
       "title": "Gjort en raketresa med IFK – här är hennes plan framåt",
