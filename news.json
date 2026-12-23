@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T21:55:01.200Z",
-  "itemCount": 4836,
+  "generatedAt": "2026-12-23T17:12:55.816Z",
+  "itemCount": 4839,
   "sourceSummary": [
     {
       "source": "IFK Norrköping",
@@ -67,6 +67,129 @@
     }
   ],
   "items": [
+    {
+      "id": "nt-stellan-carlsson-lamnar-ifk-norrkoping-jp9pz9kl",
+      "title": "Stellan Carlsson lämnar IFK: \"Intensiva och härliga år\"",
+      "summary": "Tränaren Stellan Carlssons tid i IFK Norrköping är över. – Det blev ett litet jobbigt slut, men jag har haft två väldigt intensiva och härliga år här, säger han till klubbens hemsida.",
+      "source": "Norrköpings Tidningar",
+      "sourceUrl": "https://www.nt.se/sport/fotboll",
+      "articleUrl": "https://www.nt.se/sport/fotboll/artikel/stellan-carlsson-lamnar-ifk-norrkoping/jp9pz9kl",
+      "publishedAt": "2026-12-23T17:01:00.000Z",
+      "category": "Lokal",
+      "tags": [
+        "Extern originalkälla",
+        "Lokal"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "NT"
+      ],
+      "access": {
+        "type": "paywalled",
+        "label": "Låst",
+        "allowWhenHidingPaywalled": true
+      },
+      "relevance": {
+        "level": "high",
+        "score": 88,
+        "matchedBy": [
+          "Originalkälla",
+          "Lokal originalkälla",
+          "IFK i ingress"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "nt",
+      "archiveRefs": [
+        {
+          "provider": "KB/Svenska tidningar",
+          "publication": "Norrköpings Tidningar",
+          "date": "2026-12-23",
+          "status": "expected",
+          "note": "Metadata sparad för framtida sökning i KB/Svenska tidningar."
+        }
+      ]
+    },
+    {
+      "id": "nt-for-forsta-gangen-pa-lange-behover-jag-inte-forsvara-ifk-rky4wnmj",
+      "title": "För första gången på länge behöver jag inte försvara IFK",
+      "summary": "Jag är van vid att tillbringa vintrarna med att försvara IFK Norrköping mot hånfulla kompisar. Men i år är det annorlunda. Jag kan luta mig tillbaka, äta julskinka och faktiskt lita på att klubben vet vad den gör.",
+      "source": "Norrköpings Tidningar",
+      "sourceUrl": "https://www.nt.se/sport/fotboll",
+      "articleUrl": "https://www.nt.se/sport/fotboll/artikel/for-forsta-gangen-pa-lange-behover-jag-inte-forsvara-ifk/rky4wnmj",
+      "publishedAt": "2026-12-23T15:00:00.000Z",
+      "category": "Lokal",
+      "tags": [
+        "Extern originalkälla",
+        "Lokal"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "NT"
+      ],
+      "access": {
+        "type": "paywalled",
+        "label": "Låst",
+        "allowWhenHidingPaywalled": true
+      },
+      "relevance": {
+        "level": "high",
+        "score": 88,
+        "matchedBy": [
+          "Originalkälla",
+          "Lokal originalkälla",
+          "IFK i ingress"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "nt",
+      "archiveRefs": [
+        {
+          "provider": "KB/Svenska tidningar",
+          "publication": "Norrköpings Tidningar",
+          "date": "2026-12-23",
+          "status": "expected",
+          "note": "Metadata sparad för framtida sökning i KB/Svenska tidningar."
+        }
+      ]
+    },
+    {
+      "id": "ifk-stellan-carlsson-lamnar-parken-tva-intensiva-och-haftiga-ar",
+      "title": "Stellan Carlsson lämnar Parken – “Två intensiva och häftiga år”",
+      "summary": "Stellan Carlsson lämnar Parken – “Två intensiva och häftiga år”",
+      "source": "IFK Norrköping",
+      "sourceUrl": "https://ifknorrkoping.se/nyheter/",
+      "articleUrl": "https://ifknorrkoping.se/stellan-carlsson-lamnar-parken-tva-intensiva-och-haftiga-ar/",
+      "publishedAt": "2026-12-23T14:30:07.000Z",
+      "category": "Officiellt",
+      "tags": [
+        "Officiellt"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "Officiellt"
+      ],
+      "access": {
+        "type": "free",
+        "label": "Fri läsning"
+      },
+      "relevance": {
+        "level": "high",
+        "score": 100,
+        "matchedBy": [
+          "Originalkälla",
+          "Officiell klubbkälla"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "ifk"
+    },
     {
       "id": "nt-ifk-norrkoping-moter-klassikerlag-direkt-r0evgx9j",
       "title": "Klart: De möter IFK i premiären på Idrottsparken",

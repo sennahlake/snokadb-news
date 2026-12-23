@@ -5,7 +5,31 @@
     <link>https://snokadb.se/nyheter</link>
     <description>Samlat nyhetsflöde för IFK Norrköping (metadata/länkar, inte fulltext).</description>
     <language>sv-se</language>
-    <lastBuildDate>Tue, 22 Dec 2026 18:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 17:01:00 GMT</lastBuildDate>
+    <item>
+      <title>Stellan Carlsson lämnar IFK: &quot;Intensiva och härliga år&quot;</title>
+      <link>https://www.nt.se/sport/fotboll/artikel/stellan-carlsson-lamnar-ifk-norrkoping/jp9pz9kl</link>
+      <guid isPermaLink="false">nt-stellan-carlsson-lamnar-ifk-norrkoping-jp9pz9kl</guid>
+      <pubDate>Wed, 23 Dec 2026 17:01:00 GMT</pubDate>
+      <description>Tränaren Stellan Carlssons tid i IFK Norrköping är över. – Det blev ett litet jobbigt slut, men jag har haft två väldigt intensiva och härliga år här, säger han till klubbens hemsida.</description>
+      <category>Norrköpings Tidningar</category>
+    </item>
+    <item>
+      <title>För första gången på länge behöver jag inte försvara IFK</title>
+      <link>https://www.nt.se/sport/fotboll/artikel/for-forsta-gangen-pa-lange-behover-jag-inte-forsvara-ifk/rky4wnmj</link>
+      <guid isPermaLink="false">nt-for-forsta-gangen-pa-lange-behover-jag-inte-forsvara-ifk-rky4wnmj</guid>
+      <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+      <description>Jag är van vid att tillbringa vintrarna med att försvara IFK Norrköping mot hånfulla kompisar. Men i år är det annorlunda. Jag kan luta mig tillbaka, äta julskinka och faktiskt lita på att klubben vet vad den gör.</description>
+      <category>Norrköpings Tidningar</category>
+    </item>
+    <item>
+      <title>Stellan Carlsson lämnar Parken – “Två intensiva och häftiga år”</title>
+      <link>https://ifknorrkoping.se/stellan-carlsson-lamnar-parken-tva-intensiva-och-haftiga-ar/</link>
+      <guid isPermaLink="false">ifk-stellan-carlsson-lamnar-parken-tva-intensiva-och-haftiga-ar</guid>
+      <pubDate>Wed, 23 Dec 2026 14:30:07 GMT</pubDate>
+      <description>Stellan Carlsson lämnar Parken – “Två intensiva och häftiga år”</description>
+      <category>IFK Norrköping</category>
+    </item>
     <item>
       <title>Klart: De möter IFK i premiären på Idrottsparken</title>
       <link>https://www.nt.se/sport/fotboll/artikel/ifk-norrkoping-moter-klassikerlag-direkt/r0evgx9j</link>
@@ -781,30 +805,6 @@
       <pubDate>Wed, 11 Nov 2026 20:17:58 GMT</pubDate>
       <description>Vi har avslutat säsongen i på Finnvedsvallen och i ett hus utanför Värnamo. En riktigt slapp resedagbok, matchprat och växande framtidshopp i spelare som utvecklas.</description>
       <category>Genom Ljuva Livet</category>
-    </item>
-    <item>
-      <title>Hillevie Ströbeck flyttas upp till damlaget</title>
-      <link>https://ifknorrkoping.se/hillevie-strobeck-flyttas-upp-till-damlaget/</link>
-      <guid isPermaLink="false">ifk-hillevie-strobeck-flyttas-upp-till-damlaget</guid>
-      <pubDate>Wed, 11 Nov 2026 17:00:07 GMT</pubDate>
-      <description>Hillevie Ströbeck flyttas upp till damlaget</description>
-      <category>IFK Norrköping</category>
-    </item>
-    <item>
-      <title>Franssons färska möte med IFK: &quot;Jag söker inget annat&quot;</title>
-      <link>https://www.nt.se/sport/fotboll/artikel/franssons-farska-mote-med-ifk-jag-soker-inget-annat/jdq8z74r</link>
-      <guid isPermaLink="false">nt-franssons-farska-mote-med-ifk-jag-soker-inget-annat-jdq8z74r</guid>
-      <pubDate>Wed, 11 Nov 2026 14:40:00 GMT</pubDate>
-      <description>Två av IFK:s kulturbärare hoppas alltjämt skriva nya kontrakt. – Jag ser det inte som att resan är slut, säger Alexander Fransson. – Känslan är att de också vill, säger Filip Dagerstål.</description>
-      <category>Norrköpings Tidningar</category>
-    </item>
-    <item>
-      <title>Året i superettan</title>
-      <link>https://pod.space/studiopeking/aret-i-superettan</link>
-      <guid isPermaLink="false">studio-peking-aret-i-superettan</guid>
-      <pubDate>Wed, 11 Nov 2026 07:01:43 GMT</pubDate>
-      <description>Vi sammanfattar superettansäsongen och pratar bland annat om årets spelare, årets mål och årets match. Dessutom: nya resonemang om Noel Sernelius framtid – och tre av fyra personer i poddstudion tror att IFK:s drömvärvning finns i Norge. Den fjärde riktar blicken mot Cypern. Medverkande: Eric Persson, Rebecca Candevi, Christer Gustafson och Gabriel Ohlsson.</description>
-      <category>Studio Peking</category>
     </item>
   </channel>
 </rss>
