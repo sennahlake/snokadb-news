@@ -5,7 +5,15 @@
     <link>https://snokadb.se/nyheter</link>
     <description>Samlat nyhetsflöde för IFK Norrköping (metadata/länkar, inte fulltext).</description>
     <language>sv-se</language>
-    <lastBuildDate>Wed, 23 Dec 2026 17:01:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:00:00 GMT</lastBuildDate>
+    <item>
+      <title>IFK-talangerna prisas: &quot;Norrköping är min klubb&quot;</title>
+      <link>https://www.nt.se/sport/fotboll/artikel/ifk-norrkopings-duo-utses-till-basta-juniorer/jo596m1l</link>
+      <guid isPermaLink="false">nt-ifk-norrkopings-duo-utses-till-basta-juniorer-jo596m1l</guid>
+      <pubDate>Tue, 29 Dec 2026 18:00:00 GMT</pubDate>
+      <description>Viggo Fälth och Lova Braam har stått för starka säsonger i IFK Norrköping. Nu prisas duon som Östergötlands bästa juniorer. – Det var inte någonting jag förväntade mig, säger Lova Braam. – Jag blev bara väldigt glad, berättar Viggo Fälth.</description>
+      <category>Norrköpings Tidningar</category>
+    </item>
     <item>
       <title>Stellan Carlsson lämnar IFK: &quot;Intensiva och härliga år&quot;</title>
       <link>https://www.nt.se/sport/fotboll/artikel/stellan-carlsson-lamnar-ifk-norrkoping/jp9pz9kl</link>
@@ -797,14 +805,6 @@
       <pubDate>Thu, 12 Nov 2026 02:00:00 GMT</pubDate>
       <description>Bottendramat tär. Agnes Ekberg upplever nya delar av sitt känslospektrum. – Jag har aldrig varit med om något liknande, säger hon.</description>
       <category>Norrköpings Tidningar</category>
-    </item>
-    <item>
-      <title>204. En pust av prutt</title>
-      <link>https://pod.space/genomljuvalivet/204-en-pust-av-prutt</link>
-      <guid isPermaLink="false">genom-ljuva-livet-204-en-pust-av-prutt</guid>
-      <pubDate>Wed, 11 Nov 2026 20:17:58 GMT</pubDate>
-      <description>Vi har avslutat säsongen i på Finnvedsvallen och i ett hus utanför Värnamo. En riktigt slapp resedagbok, matchprat och växande framtidshopp i spelare som utvecklas.</description>
-      <category>Genom Ljuva Livet</category>
     </item>
   </channel>
 </rss>
