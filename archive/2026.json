@@ -1,7 +1,212 @@
 {
   "year": 2026,
-  "itemCount": 922,
+  "itemCount": 927,
   "items": [
+    {
+      "id": "ifk-agnes-karlsson-flyttas-upp-till-damlaget",
+      "title": "Agnes Karlsson flyttas upp till damlaget",
+      "summary": "Agnes Karlsson flyttas upp till damlaget",
+      "source": "IFK Norrköping",
+      "sourceUrl": "https://ifknorrkoping.se/nyheter/",
+      "articleUrl": "https://ifknorrkoping.se/agnes-karlsson-flyttas-upp-till-damlaget/",
+      "publishedAt": "2026-12-30T15:59:58.000Z",
+      "category": "Officiellt",
+      "tags": [
+        "Officiellt",
+        "Dam"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "Officiellt"
+      ],
+      "access": {
+        "type": "free",
+        "label": "Fri läsning"
+      },
+      "relevance": {
+        "level": "high",
+        "score": 100,
+        "matchedBy": [
+          "Originalkälla",
+          "Officiell klubbkälla"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "ifk"
+    },
+    {
+      "id": "nt-anton-eriksson-lamnar-ifk-norrkoping-jo597o7l",
+      "title": "Backen lämnar IFK: \"En del av något unikt\"",
+      "summary": "Fem år, 115 matcher och många minnen. Nu är Anton Erikssons tid i IFK Norrköping över. – Det har varit en stor familj där jag känt mig hemma från första dagen, säger han i ett uttalande på klubbens hemsida.",
+      "source": "Norrköpings Tidningar",
+      "sourceUrl": "https://www.nt.se/sport/fotboll",
+      "articleUrl": "https://www.nt.se/sport/fotboll/artikel/anton-eriksson-lamnar-ifk-norrkoping/jo597o7l",
+      "publishedAt": "2026-12-30T15:51:00.000Z",
+      "category": "Lokal",
+      "tags": [
+        "Extern originalkälla",
+        "Lokal"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "NT"
+      ],
+      "access": {
+        "type": "paywalled",
+        "label": "Låst",
+        "allowWhenHidingPaywalled": true
+      },
+      "relevance": {
+        "level": "high",
+        "score": 88,
+        "matchedBy": [
+          "Originalkälla",
+          "Lokal originalkälla",
+          "IFK i ingress"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "nt",
+      "archiveRefs": [
+        {
+          "provider": "KB/Svenska tidningar",
+          "publication": "Norrköpings Tidningar",
+          "date": "2026-12-30",
+          "status": "expected",
+          "note": "Metadata sparad för framtida sökning i KB/Svenska tidningar."
+        }
+      ]
+    },
+    {
+      "id": "ifk-anton-eriksson-lamnar-ifk-norrkoping",
+      "title": "Anton Eriksson lämnar IFK Norrköping",
+      "summary": "Anton Eriksson lämnar IFK Norrköping",
+      "source": "IFK Norrköping",
+      "sourceUrl": "https://ifknorrkoping.se/nyheter/",
+      "articleUrl": "https://ifknorrkoping.se/anton-eriksson-lamnar-ifk-norrkoping/",
+      "publishedAt": "2026-12-30T15:20:05.000Z",
+      "category": "Officiellt",
+      "tags": [
+        "Officiellt",
+        "Herr"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "Officiellt"
+      ],
+      "access": {
+        "type": "free",
+        "label": "Fri läsning"
+      },
+      "relevance": {
+        "level": "high",
+        "score": 100,
+        "matchedBy": [
+          "Originalkälla",
+          "Officiell klubbkälla",
+          "IFK i rubrik",
+          "Kopplad spelare"
+        ]
+      },
+      "players": [
+        {
+          "name": "Anton Eriksson",
+          "slug": "anton-eriksson",
+          "side": "Herr",
+          "relation": "current",
+          "currentSeason": 2026,
+          "seasons": [
+            2026
+          ]
+        }
+      ],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "ifk"
+    },
+    {
+      "id": "nt-elsa-brannberg-johansson-skriver-proffskontrakt-med-ifk-rgoy2dmj",
+      "title": "Elsa Brännberg Johansson skriver kontrakt med IFK Norrköping",
+      "summary": "IFK Norrköping har gjort klart med ett nyförvärv, från sin egen organisation. Detta i form av försvararen Elsa Brännberg Johansson. – Jag har jobbat hårt varje vecka för att få den här chansen, säger hon i ett uttalande på IFK:s hemsida.",
+      "source": "Norrköpings Tidningar",
+      "sourceUrl": "https://www.nt.se/sport/fotboll",
+      "articleUrl": "https://www.nt.se/sport/fotboll/artikel/elsa-brannberg-johansson-skriver-proffskontrakt-med-ifk/rgoy2dmj",
+      "publishedAt": "2026-12-30T13:23:00.000Z",
+      "category": "Lokal",
+      "tags": [
+        "Extern originalkälla",
+        "Lokal"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "NT"
+      ],
+      "access": {
+        "type": "paywalled",
+        "label": "Låst",
+        "allowWhenHidingPaywalled": true
+      },
+      "relevance": {
+        "level": "high",
+        "score": 92,
+        "matchedBy": [
+          "Originalkälla",
+          "Lokal originalkälla",
+          "IFK i rubrik"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "nt",
+      "archiveRefs": [
+        {
+          "provider": "KB/Svenska tidningar",
+          "publication": "Norrköpings Tidningar",
+          "date": "2026-12-30",
+          "status": "expected",
+          "note": "Metadata sparad för framtida sökning i KB/Svenska tidningar."
+        }
+      ]
+    },
+    {
+      "id": "ifk-elsa-brannberg-johansson-flyttas-upp-till-damlaget",
+      "title": "Elsa Brännberg Johansson flyttas upp till damlaget",
+      "summary": "Elsa Brännberg Johansson flyttas upp till damlaget",
+      "source": "IFK Norrköping",
+      "sourceUrl": "https://ifknorrkoping.se/nyheter/",
+      "articleUrl": "https://ifknorrkoping.se/elsa-brannberg-johansson-flyttas-upp-till-damlaget/",
+      "publishedAt": "2026-12-30T10:59:57.000Z",
+      "category": "Officiellt",
+      "tags": [
+        "Officiellt",
+        "Dam"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "Officiellt"
+      ],
+      "access": {
+        "type": "free",
+        "label": "Fri läsning"
+      },
+      "relevance": {
+        "level": "high",
+        "score": 100,
+        "matchedBy": [
+          "Originalkälla",
+          "Officiell klubbkälla"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "ifk"
+    },
     {
       "id": "nt-ifk-norrkopings-duo-utses-till-basta-juniorer-jo596m1l",
       "title": "IFK-talangerna prisas: \"Norrköping är min klubb\"",
