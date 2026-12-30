@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T16:00:28.123Z",
-  "itemCount": 4845,
+  "generatedAt": "2026-12-30T22:01:24.990Z",
+  "itemCount": 4846,
   "sourceSummary": [
     {
       "source": "IFK Norrköping",
@@ -10,7 +10,7 @@
     },
     {
       "source": "Norrköpings Tidningar",
-      "count": 2,
+      "count": 3,
       "ok": true
     },
     {
@@ -67,6 +67,51 @@
     }
   ],
   "items": [
+    {
+      "id": "nt-agnes-karlsson-klar-for-ifk-norrkopings-a-lag-l785p6xj",
+      "title": "Norrköpingstalangen skriver a-lagskontrakt: \"Hon älskar IFK\"",
+      "summary": "Hon har spelat i IFK Norrköpings akademi sedan dess begynnelse. Nu får Agnes Karlsson chansen i seniorlaget. – Jag är stolt över mig själv, säger 19-åringen i ett uttalande på klubbens hemsida.",
+      "source": "Norrköpings Tidningar",
+      "sourceUrl": "https://www.nt.se/sport/fotboll",
+      "articleUrl": "https://www.nt.se/sport/fotboll/artikel/agnes-karlsson-klar-for-ifk-norrkopings-a-lag/l785p6xj",
+      "publishedAt": "2026-12-30T16:29:00.000Z",
+      "category": "Lokal",
+      "tags": [
+        "Extern originalkälla",
+        "Lokal"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "NT"
+      ],
+      "access": {
+        "type": "paywalled",
+        "label": "Låst",
+        "allowWhenHidingPaywalled": true
+      },
+      "relevance": {
+        "level": "high",
+        "score": 92,
+        "matchedBy": [
+          "Originalkälla",
+          "Lokal originalkälla",
+          "IFK i rubrik"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "nt",
+      "archiveRefs": [
+        {
+          "provider": "KB/Svenska tidningar",
+          "publication": "Norrköpings Tidningar",
+          "date": "2026-12-30",
+          "status": "expected",
+          "note": "Metadata sparad för framtida sökning i KB/Svenska tidningar."
+        }
+      ]
+    },
     {
       "id": "ifk-agnes-karlsson-flyttas-upp-till-damlaget",
       "title": "Agnes Karlsson flyttas upp till damlaget",

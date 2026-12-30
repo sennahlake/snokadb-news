@@ -5,7 +5,15 @@
     <link>https://snokadb.se/nyheter</link>
     <description>Samlat nyhetsflöde för IFK Norrköping (metadata/länkar, inte fulltext).</description>
     <language>sv-se</language>
-    <lastBuildDate>Wed, 30 Dec 2026 15:59:58 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 16:29:00 GMT</lastBuildDate>
+    <item>
+      <title>Norrköpingstalangen skriver a-lagskontrakt: &quot;Hon älskar IFK&quot;</title>
+      <link>https://www.nt.se/sport/fotboll/artikel/agnes-karlsson-klar-for-ifk-norrkopings-a-lag/l785p6xj</link>
+      <guid isPermaLink="false">nt-agnes-karlsson-klar-for-ifk-norrkopings-a-lag-l785p6xj</guid>
+      <pubDate>Wed, 30 Dec 2026 16:29:00 GMT</pubDate>
+      <description>Hon har spelat i IFK Norrköpings akademi sedan dess begynnelse. Nu får Agnes Karlsson chansen i seniorlaget. – Jag är stolt över mig själv, säger 19-åringen i ett uttalande på klubbens hemsida.</description>
+      <category>Norrköpings Tidningar</category>
+    </item>
     <item>
       <title>Agnes Karlsson flyttas upp till damlaget</title>
       <link>https://ifknorrkoping.se/agnes-karlsson-flyttas-upp-till-damlaget/</link>
@@ -797,14 +805,6 @@
       <pubDate>Sat, 14 Nov 2026 15:01:38 GMT</pubDate>
       <description>Ebba och Sofia lämnar “Parken” – trotjänarna hyllas före avspark</description>
       <category>IFK Norrköping</category>
-    </item>
-    <item>
-      <title>Främsta målskytten saknas – så tänker IFK</title>
-      <link>https://www.nt.se/sport/fotboll/artikel/framsta-malskytten-saknas-sa-tanker-ifk/r1wkgp6l</link>
-      <guid isPermaLink="false">nt-framsta-malskytten-saknas-sa-tanker-ifk-r1wkgp6l</guid>
-      <pubDate>Sat, 14 Nov 2026 13:01:00 GMT</pubDate>
-      <description>Emma Engström är avstängd. Vem ersätter henne när säsongen ska avgöras? – Vi har många som är bra och ser starka ut, säger Stefan Hellberg.</description>
-      <category>Norrköpings Tidningar</category>
     </item>
   </channel>
 </rss>
