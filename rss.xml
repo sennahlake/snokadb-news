@@ -5,7 +5,15 @@
     <link>https://snokadb.se/nyheter</link>
     <description>Samlat nyhetsflöde för IFK Norrköping (metadata/länkar, inte fulltext).</description>
     <language>sv-se</language>
-    <lastBuildDate>Wed, 30 Dec 2026 16:29:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:00:00 GMT</lastBuildDate>
+    <item>
+      <title>&quot;Ett klockrent nyförvärv för Norrköping&quot;</title>
+      <link>https://www.nt.se/sport/fotboll/artikel/ifk-norrkoping-varvar-hakon-butli-hammer/rky48eej</link>
+      <guid isPermaLink="false">nt-ifk-norrkoping-varvar-hakon-butli-hammer-rky48eej</guid>
+      <pubDate>Thu, 31 Dec 2026 14:00:00 GMT</pubDate>
+      <description>IFK Norrköping har gjort klart med ett prestigeförvärv från Norge. Men det är inte bara på fotbollsplanen som Håkon Butli Hammer imponerar. – Det är typ världens bästa kille, säger hans tidigare tränare Jörgen Wålemark.</description>
+      <category>Norrköpings Tidningar</category>
+    </item>
     <item>
       <title>Norrköpingstalangen skriver a-lagskontrakt: &quot;Hon älskar IFK&quot;</title>
       <link>https://www.nt.se/sport/fotboll/artikel/agnes-karlsson-klar-for-ifk-norrkopings-a-lag/l785p6xj</link>
@@ -797,14 +805,6 @@
       <pubDate>Sat, 14 Nov 2026 15:43:00 GMT</pubDate>
       <description>Trotjänarna har gjort sitt. Ebba Handfast och Sofia Hjern lämnar IFK efter säsongen.</description>
       <category>Norrköpings Tidningar</category>
-    </item>
-    <item>
-      <title>Ebba och Sofia lämnar “Parken” – trotjänarna hyllas före avspark</title>
-      <link>https://ifknorrkoping.se/ebba-och-sofia-lamnar-parken-trotjanarna-hyllas-fore-avspark/</link>
-      <guid isPermaLink="false">ifk-ebba-och-sofia-lamnar-parken-trotjanarna-hyllas-fore-avspark</guid>
-      <pubDate>Sat, 14 Nov 2026 15:01:38 GMT</pubDate>
-      <description>Ebba och Sofia lämnar “Parken” – trotjänarna hyllas före avspark</description>
-      <category>IFK Norrköping</category>
     </item>
   </channel>
 </rss>

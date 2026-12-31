@@ -1,7 +1,52 @@
 {
   "year": 2026,
-  "itemCount": 928,
+  "itemCount": 929,
   "items": [
+    {
+      "id": "nt-ifk-norrkoping-varvar-hakon-butli-hammer-rky48eej",
+      "title": "\"Ett klockrent nyförvärv för Norrköping\"",
+      "summary": "IFK Norrköping har gjort klart med ett prestigeförvärv från Norge. Men det är inte bara på fotbollsplanen som Håkon Butli Hammer imponerar. – Det är typ världens bästa kille, säger hans tidigare tränare Jörgen Wålemark.",
+      "source": "Norrköpings Tidningar",
+      "sourceUrl": "https://www.nt.se/sport/fotboll",
+      "articleUrl": "https://www.nt.se/sport/fotboll/artikel/ifk-norrkoping-varvar-hakon-butli-hammer/rky48eej",
+      "publishedAt": "2026-12-31T14:00:00.000Z",
+      "category": "Lokal",
+      "tags": [
+        "Extern originalkälla",
+        "Lokal"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "NT"
+      ],
+      "access": {
+        "type": "paywalled",
+        "label": "Låst",
+        "allowWhenHidingPaywalled": true
+      },
+      "relevance": {
+        "level": "high",
+        "score": 88,
+        "matchedBy": [
+          "Originalkälla",
+          "Lokal originalkälla",
+          "IFK i ingress"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "nt",
+      "archiveRefs": [
+        {
+          "provider": "KB/Svenska tidningar",
+          "publication": "Norrköpings Tidningar",
+          "date": "2026-12-31",
+          "status": "expected",
+          "note": "Metadata sparad för framtida sökning i KB/Svenska tidningar."
+        }
+      ]
+    },
     {
       "id": "nt-agnes-karlsson-klar-for-ifk-norrkopings-a-lag-l785p6xj",
       "title": "Norrköpingstalangen skriver a-lagskontrakt: \"Hon älskar IFK\"",
