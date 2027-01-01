@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T18:39:47.689Z",
-  "itemCount": 4847,
+  "generatedAt": "2027-01-01T16:39:23.948Z",
+  "itemCount": 4848,
   "sourceSummary": [
     {
       "source": "IFK Norrköping",
@@ -67,6 +67,40 @@
     }
   ],
   "items": [
+    {
+      "id": "ifk-jakob-simsek-flyttas-upp-till-herrlaget",
+      "title": "Jakob Simsek flyttas upp till herrlaget",
+      "summary": "Jakob Simsek flyttas upp till herrlaget",
+      "source": "IFK Norrköping",
+      "sourceUrl": "https://ifknorrkoping.se/nyheter/",
+      "articleUrl": "https://ifknorrkoping.se/jakob-simsek-flyttas-upp-till-herrlaget/",
+      "publishedAt": "2027-01-01T16:03:56.000Z",
+      "category": "Officiellt",
+      "tags": [
+        "Officiellt",
+        "Herr"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "Officiellt"
+      ],
+      "access": {
+        "type": "free",
+        "label": "Fri läsning"
+      },
+      "relevance": {
+        "level": "high",
+        "score": 100,
+        "matchedBy": [
+          "Originalkälla",
+          "Officiell klubbkälla"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "ifk"
+    },
     {
       "id": "nt-ifk-norrkoping-varvar-hakon-butli-hammer-rky48eej",
       "title": "\"Ett klockrent nyförvärv för Norrköping\"",

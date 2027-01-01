@@ -5,7 +5,15 @@
     <link>https://snokadb.se/nyheter</link>
     <description>Samlat nyhetsflöde för IFK Norrköping (metadata/länkar, inte fulltext).</description>
     <language>sv-se</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 16:03:56 GMT</lastBuildDate>
+    <item>
+      <title>Jakob Simsek flyttas upp till herrlaget</title>
+      <link>https://ifknorrkoping.se/jakob-simsek-flyttas-upp-till-herrlaget/</link>
+      <guid isPermaLink="false">ifk-jakob-simsek-flyttas-upp-till-herrlaget</guid>
+      <pubDate>Fri, 01 Jan 2027 16:03:56 GMT</pubDate>
+      <description>Jakob Simsek flyttas upp till herrlaget</description>
+      <category>IFK Norrköping</category>
+    </item>
     <item>
       <title>&quot;Ett klockrent nyförvärv för Norrköping&quot;</title>
       <link>https://www.nt.se/sport/fotboll/artikel/ifk-norrkoping-varvar-hakon-butli-hammer/rky48eej</link>
@@ -797,14 +805,6 @@
       <pubDate>Sat, 14 Nov 2026 16:40:39 GMT</pubDate>
       <description>&quot;På återseende&quot; The post Två trotjänare lämnar IFK Norrköping appeared first on FotbollDirekt .</description>
       <category>FotbollDirekt</category>
-    </item>
-    <item>
-      <title>Trotjänarna lämnar IFK: &quot;Vi har upplevt så mycket&quot;</title>
-      <link>https://www.nt.se/sport/fotboll/artikel/trotjanarna-lamnar-ifk-vi-har-upplevt-sa-mycket/r35kvk8j</link>
-      <guid isPermaLink="false">nt-trotjanarna-lamnar-ifk-vi-har-upplevt-sa-mycket-r35kvk8j</guid>
-      <pubDate>Sat, 14 Nov 2026 15:43:00 GMT</pubDate>
-      <description>Trotjänarna har gjort sitt. Ebba Handfast och Sofia Hjern lämnar IFK efter säsongen.</description>
-      <category>Norrköpings Tidningar</category>
     </item>
   </channel>
 </rss>
