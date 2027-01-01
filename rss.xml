@@ -5,7 +5,15 @@
     <link>https://snokadb.se/nyheter</link>
     <description>Samlat nyhetsflöde för IFK Norrköping (metadata/länkar, inte fulltext).</description>
     <language>sv-se</language>
-    <lastBuildDate>Fri, 01 Jan 2027 16:03:56 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 16:52:00 GMT</lastBuildDate>
+    <item>
+      <title>Klart: IFK-talangen flyttas upp till a-laget</title>
+      <link>https://www.nt.se/sport/fotboll/artikel/jakob-simsek-till-ifk-norrkopings-a-lag/r1wv8ppl</link>
+      <guid isPermaLink="false">nt-jakob-simsek-till-ifk-norrkopings-a-lag-r1wv8ppl</guid>
+      <pubDate>Fri, 01 Jan 2027 16:52:00 GMT</pubDate>
+      <description>Jakob Simsek hade ett händelserikt 2026. Och 2027 kunde knappats börja bättre. På nyårsdagen bekräftar IFK Norrköping att 16-åringen kommer att ingå i den allsvenska truppen. – Han är otroligt ambitiös, säger sportchefen Henrik Jurelius till hemsidan.</description>
+      <category>Norrköpings Tidningar</category>
+    </item>
     <item>
       <title>Jakob Simsek flyttas upp till herrlaget</title>
       <link>https://ifknorrkoping.se/jakob-simsek-flyttas-upp-till-herrlaget/</link>
@@ -797,14 +805,6 @@
       <pubDate>Sun, 15 Nov 2026 04:00:00 GMT</pubDate>
       <description>IFK vill förlänga och klubbar visar intresse. Carrie Jones tar itu med framtiden efter säsongen. – Allt handlar om här och nu, det är allt jag kan tänka på, säger lagkaptenen.</description>
       <category>Norrköpings Tidningar</category>
-    </item>
-    <item>
-      <title>Två trotjänare lämnar IFK Norrköping</title>
-      <link>https://fotbolldirekt.se/damallsvenskan/tva-trotjanare-lamnar-ifk-norrkoping/</link>
-      <guid isPermaLink="false">fotbolldirekt-damallsvenskan-tva-trotjanare-lamnar-ifk-norrkoping</guid>
-      <pubDate>Sat, 14 Nov 2026 16:40:39 GMT</pubDate>
-      <description>&quot;På återseende&quot; The post Två trotjänare lämnar IFK Norrköping appeared first on FotbollDirekt .</description>
-      <category>FotbollDirekt</category>
     </item>
   </channel>
 </rss>

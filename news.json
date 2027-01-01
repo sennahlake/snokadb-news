@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:39:23.948Z",
-  "itemCount": 4848,
+  "generatedAt": "2027-01-01T22:41:21.377Z",
+  "itemCount": 4849,
   "sourceSummary": [
     {
       "source": "IFK Norrköping",
@@ -67,6 +67,51 @@
     }
   ],
   "items": [
+    {
+      "id": "nt-jakob-simsek-till-ifk-norrkopings-a-lag-r1wv8ppl",
+      "title": "Klart: IFK-talangen flyttas upp till a-laget",
+      "summary": "Jakob Simsek hade ett händelserikt 2026. Och 2027 kunde knappats börja bättre. På nyårsdagen bekräftar IFK Norrköping att 16-åringen kommer att ingå i den allsvenska truppen. – Han är otroligt ambitiös, säger sportchefen Henrik Jurelius till hemsidan.",
+      "source": "Norrköpings Tidningar",
+      "sourceUrl": "https://www.nt.se/sport/fotboll",
+      "articleUrl": "https://www.nt.se/sport/fotboll/artikel/jakob-simsek-till-ifk-norrkopings-a-lag/r1wv8ppl",
+      "publishedAt": "2027-01-01T16:52:00.000Z",
+      "category": "Lokal",
+      "tags": [
+        "Extern originalkälla",
+        "Lokal"
+      ],
+      "keywords": [
+        "IFK Norrköping",
+        "NT"
+      ],
+      "access": {
+        "type": "paywalled",
+        "label": "Låst",
+        "allowWhenHidingPaywalled": true
+      },
+      "relevance": {
+        "level": "high",
+        "score": 88,
+        "matchedBy": [
+          "Originalkälla",
+          "Lokal originalkälla",
+          "IFK i ingress"
+        ]
+      },
+      "players": [],
+      "leaders": [],
+      "matches": [],
+      "fetchSource": "nt",
+      "archiveRefs": [
+        {
+          "provider": "KB/Svenska tidningar",
+          "publication": "Norrköpings Tidningar",
+          "date": "2027-01-01",
+          "status": "expected",
+          "note": "Metadata sparad för framtida sökning i KB/Svenska tidningar."
+        }
+      ]
+    },
     {
       "id": "ifk-jakob-simsek-flyttas-upp-till-herrlaget",
       "title": "Jakob Simsek flyttas upp till herrlaget",
